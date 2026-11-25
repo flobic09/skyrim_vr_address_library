@@ -1667,6 +1667,7 @@ sseid,aeid,confidence,name
 11622,11768,1,
 11623,11769,1,
 11631,11777,1,
+11632,11778,2,
 11633,11779,3,RE::RE:ExtradataList::setLinkedRef
 11634,11780,1,
 11635,11781,1,
@@ -1797,6 +1798,7 @@ sseid,aeid,confidence,name
 12194,12327,1,BSTArrayAllocatorFunctor_BSTSmallArrayHeapAllocator_16__::Free_*
 12203,12331,3,"bool BSPointerHandleManagerInterface::GetSmartPointer(RefHandle* a_handle, NiPointer<TESObjectREFR>* a_refrOut)"
 12204,12332,3,RE::LookupReferenceByHandle
+12215,12340,3,
 12220,12345,1,
 12221,12346,1,
 12222,12347,1,
@@ -2004,6 +2006,7 @@ sseid,aeid,confidence,name
 13140,13280,1,TES::sub_*
 13147,13287,3,TES::SetGridFromPosition
 13148,13288,3,TES::UpdateGridForPosition
+13152,13292,2,
 13153,13293,1,TES::sub_*
 13155,13295,1,TES::sub_*
 13156,13296,1,
@@ -2318,9 +2321,14 @@ sseid,aeid,confidence,name
 14611,14786,1,
 14612,14787,1,TESObjectLIGH::sub_*
 14613,14788,1,TESForm::GetMeshNameWithoutPrefix_*
+14635,32667,3,
 14704,14875,3,RE::TESHarvestedEvent::GetEventSource
 14809,14988,3,RE::TESForm::GetWeight
+15033,15207,2,
+15041,15215,2,
+15045,15220,2,
 15156,15329,3,BGSDynamicPersistenceManager::DemoteReferences
+15159,15332,2,
 15492,15657,3,BipedAnim::SetRoot
 15495,15660,3,FEC::UpdateCollision::RemoveNodeFromScene
 15501,15678,3,FEC::ProcessObject::attachArmorAddon
@@ -2360,7 +2368,9 @@ sseid,aeid,confidence,name
 15890,16130,3,RE::InventoryChanges::InitFromContainerExtra
 15916,41558,3,RE::TESActionData::Ctor
 15967,16212,3,RE::BSPointerHandleManagerInterface::GetHandle
+16173,16405,2,
 16175,16407,3,RE::ScreenSplatter::Clear
+16188,16421,2,
 16293,16537,1,TESRegionDataObjects::ConstructSelf_*
 16296,16540,1,TESRegionDataObjects::IsLoaded_*
 16297,16541,1,TESRegionDataObjects::dtor_*
@@ -2926,6 +2936,8 @@ sseid,aeid,confidence,name
 19073,19479,1,NiTMapBase_DFALL_NiTMapItem_NiAVObject::QUEUED_ATTACH___NiAVObject::QUEUED_ATTACH_::key_eq_*
 19074,19480,1,NiTMapBase_DFALL_NiTMapItem_NiAVObject::QUEUED_ATTACH___NiAVObject::QUEUED_ATTACH_::hash_function_*
 19075,19481,1,NiTMap_NiAVObject::QUEUED_ATTACH_::malloc_value_*
+19076,19482,1,
+19078,19484,1,
 19092,19494,1,TESObjectREFR::SameWorldspace_*
 19093,19495,1,
 19094,19496,1,
@@ -2950,6 +2962,7 @@ sseid,aeid,confidence,name
 19207,19633,3,bool NiNode::DetachFemaleAddonNode()
 19209,19635,3,bool NiNode::ActivateAddonNode()
 19212,19638,3,bool NiNode::HasAddonNodes()
+19222,19648,2,
 19238,19664,3,RE::TESObjectREFR::GetScale_14028CC60
 19254,19680,3,TESObjectREFR::ClearLight
 19277,19703,3,RE::TESObjectREFR::GetWeightInContainer
@@ -2965,6 +2978,7 @@ sseid,aeid,confidence,name
 19317,19744,1,TESObjectREFR::sub_*
 19318,19745,1,TESObjectREFR::sub_*
 19319,19746,1,TESObjectREFR::sub_*
+19320,19747,2,
 19326,19753,3,RE::TESObjectREFR::GetTransform
 19337,19764,1,
 19338,19765,3,RE::Actor::IsLimbGone
@@ -3002,6 +3016,7 @@ sseid,aeid,confidence,name
 19405,19832,3,"void TESObjectREFR::UpdateAddonNodeSounds(NiAVObject* a_node, bool a_stop)"
 19409,19837,3,void TESObjectREFR::AddToWaterSystem()
 19410,19838,3,void TESObjectREFR::RemoveFromWaterSystem()
+19437,19865,2,
 19446,19872,3,RE::TESObjectREFR::InstantiateHitShader
 19457,19457,3,FUN_14029d510
 19503,19930,3,BGSWaterCollisionManager::BGSWaterUpdateI::`scalar_deleting_destructor'
@@ -3010,13 +3025,24 @@ sseid,aeid,confidence,name
 19617,20019,3,BGSWaterCollisionManager::bhkWaterfall::GetTransform
 19750,20144,2,
 19752,20146,2,
+19757,53381,3,
+19760,20154,3,
+19762,20157,2,
+19771,20166,2,
 19805,20210,3,RE::TESObjectREFR::IsAnOwner
 19811,20216,3,void* TESObjectREFR::GetTeleportData()
+19839,20244,2,
+19847,20254,2,
 19857,20264,3,RE::TESObjectREFR::InitChildActivates
+19870,20277,2,
+19871,20278,2,
+19872,20279,2,
 20089,20536,3,TESWorldSpace::CollectMapMarkerHandles
 20095,20543,3,RE::TESWorldSpace::GetSkyCell
 20110,20559,3,TESWorldSpace::GetOffsetData
 20529,20968,3,RE::BGSMaterialType::GetMaterialType
+21400,21873,2,
+21434,21919,2,
 21886,22368,1,GameFunc::handler::IncrementPCSkill_*
 21887,22369,1,GameFunc::handler::UpdateLevel_*
 21889,22371,1,GameFunc::handler::IsOwner_*
@@ -3416,6 +3442,7 @@ sseid,aeid,confidence,name
 24105,24603,1,
 24106,24604,1,
 24107,24605,1,Character::sub_*
+24129,24628,3,
 24183,24687,3,"void TESNPC::SetFaceMorph(std::int32_t a_index, float a_value)"
 24184,24688,3,float TESNPC::GetFaceMorph(std::int32_t a_index)
 24185,24689,3,"void TESNPC::SetFacePart(std::int32_t a_index, std::int32_t a_value)"
@@ -3564,6 +3591,8 @@ sseid,aeid,confidence,name
 25977,26586,3,RE::BSFaceGenAnimationData::Reset
 25980,26594,3,RE::BSFaceGenAnimationData::SetExpressionOverride
 26259,26838,3,RE::BSFaceGenManager::PrepareHeadPartForShaders
+26407,26988,2,
+26497,27093,2,
 26674,27350,2,
 26753,27429,2,void* BGSPackageDataList::GetByUID(std::uint8_t a_uid)
 27430,28151,3,
@@ -3956,6 +3985,7 @@ sseid,aeid,confidence,name
 28726,29479,1,
 28729,29482,1,BGSVisitProceduresCheckGuardWarnTarget::Func0_*
 28731,29487,1,
+28739,29503,2,
 28742,29506,1,TESPackage::sub_*
 28743,29507,1,
 28744,29508,1,TESPackage::sub_*
@@ -3969,17 +3999,25 @@ sseid,aeid,confidence,name
 28763,29537,1,TESPackage::sub_*
 28764,29538,1,TESPackage::sub_*
 28765,29539,1,TESPackage::sub_*
+28769,29543,2,
 28771,29545,1,TESPackage::InitializeData_*
 28773,29547,1,TESPackage::Load_*
 28774,29548,1,TESPackage::InitItemImpl_*
 28776,29552,1,
 28778,29554,1,
 28781,29557,1,TESPackage::sub_*
+28782,29558,2,
+28783,29559,2,
+28786,29562,2,
+28787,29563,2,
 28788,29564,1,TESPackage::sub_140438310
 28789,29565,1,TESPackage::sub_140438500
+28790,29566,2,
 28791,29567,1,TESPackage::sub_*
 28792,29568,1,TESPackage::sub_*
 28801,29577,1,TESPackage::IsActorAtRefTarget_*
+28817,29619,2,
+28822,29624,2,
 28881,29677,3,
 28882,29678,3,
 28883,29679,3,
@@ -4162,6 +4200,7 @@ sseid,aeid,confidence,name
 29762,30581,1,
 29763,30582,1,
 29764,30583,1,
+29765,30584,2,
 29795,30612,1,ObstacleTaskData::Func2_*
 29797,30614,1,ObstacleTaskData::sub_*
 29799,30616,1,
@@ -4286,6 +4325,7 @@ sseid,aeid,confidence,name
 30467,31307,1,
 30468,31308,1,PathingRequestFlyHover::Func2_*
 30471,31311,1,PathingRequestFlyHover::Func3_*
+30493,31334,2,
 30494,31335,1,
 30497,31338,1,PathingRequestFlyLand::Func1_*
 30498,31339,1,
@@ -4329,6 +4369,7 @@ sseid,aeid,confidence,name
 30611,31440,1,
 30614,31439,1,
 30615,31457,1,
+30633,31475,2,
 30639,31477,1,PathingRequestStopMoving::Func0_*
 30640,31467,1,
 30645,31481,1,
@@ -4349,6 +4390,7 @@ sseid,aeid,confidence,name
 31341,32126,3,BGSWaterCollisionManager::bshkAutoWater::GetTransform
 31342,32127,3,BGSWaterCollisionManager::bshkAutoWater::IsActive
 31410,32217,3,RE::TESWaterSystem::AddRipple
+31719,32487,2,
 31812,32582,3,
 31813,32583,3,
 31949,32703,3,
@@ -4677,6 +4719,7 @@ sseid,aeid,confidence,name
 34549,35404,1,GetJobListByIndex_*
 34552,35407,1,
 34553,35408,1,
+34554,35409,2,
 34555,35410,1,
 34556,35411,1,
 34557,35412,1,JobListManager__ServingThread::sub_*
@@ -4752,6 +4795,7 @@ sseid,aeid,confidence,name
 34857,35767,1,BGSSaveLoadManager::sub_*
 34860,35770,1,BGSSaveLoadManager::sub_*
 34861,35771,1,BGSSaveLoadManager::sub_*
+34862,35772,3,RE::BGSSaveLoadManager::ProcessEvents
 34874,35785,1,RegionalSaveNames::DoNameSave
 34968,35877,1,
 34984,35890,1,
@@ -4798,8 +4842,11 @@ sseid,aeid,confidence,name
 35151,36041,1,BGSSaveFormBuffer::Func0_*
 35155,36045,1,BGSSaveGameBuffer::sub_*
 35157,36047,1,BGSSaveGameBuffer::sub_*
+35166,36056,3,
 35199,36091,3,RE::MemoryManager::RegisterMemoryManager
+35208,36104,2,
 35317,36212,3,RE::BGSImpactManager::PlayImpactSound
+35318,36213,2,
 35320,36215,3,RE::BGSImpactManager::PlayImpactEffect
 35413,36311,3,RE::Calendar::GetTimeDateString
 35493,36460,3,
@@ -4824,13 +4871,25 @@ sseid,aeid,confidence,name
 35516,36483,3,
 35551,36544,3,RE::Main::MainLoop
 35560,36559,3,RE::Main::Draw
+35566,36565,2,
+35569,36571,2,
+35570,36573,2,
 35571,36574,3,Main::UpdateCullingFrustum
+35572,36575,2,
+35578,36581,2,
+35581,36587,2,
 35583,36589,3,
 35593,36601,3,RE::Main::ReloadFormData
+35605,36615,2,
 35620,36630,3,RE::Main::SetupPlayerBaseForm
+35622,36632,2,
+35658,36663,3,RE::MovementControllerActiveSets::ctor
 35754,36755,3,
 35869,36840,3,SceneGraph::SetNearDistance
 35871,36842,3,SceneGraph::SetFarDistance
+35912,36887,2,
+35914,36889,2,
+35916,36891,2,
 35978,36953,3,RE::TaskQueueInterface::QueueBulletWaterDisplacementTask
 35987,36962,3,RE::TaskQueueInterface::QueueRemoveSpellTask
 36174,37147,2,
@@ -4851,15 +4910,22 @@ sseid,aeid,confidence,name
 36715,37725,3,bool MagicTarget::IsInvulnerable()
 36723,37735,3,RE::Actor::KillImmediate
 36775,37791,3,RE::Actor::InitItemImpl
+36776,37792,2,
+36794,37810,2,
 36796,37812,1,Character::sub_*
 36797,37813,1,Character::sub_*
 36799,37815,1,Character::sub_*
 36800,37816,1,Character::sub_*
 36801,37817,3,RE::Actor::StopMoving
 36802,37818,3,RE::Actor::StopMovement
+36807,37823,2,
+36810,37826,2,
+36811,37827,2,
+36815,37831,2,
 36825,37841,1,Character::sub_*
 36826,37842,1,Actor::sub_*
 36828,37844,1,Actor::sub_*
+36829,37845,2,
 36831,37847,1,Actor::sub_*
 36832,37848,1,Actor::sub_*
 36833,37849,1,Actor::sub_*
@@ -5116,9 +5182,15 @@ sseid,aeid,confidence,name
 37964,38920,1,
 37965,38921,1,
 37968,38924,1,
+38024,38980,2,
+38026,38982,2,
+38029,38985,2,
 38044,39000,2,
 38071,39026,3,ClearModifiers
 38079,39033,3,RE::TaskQueueInterface::ShouldUseTaskQueue
+38080,39034,2,
+38082,39036,2,
+38083,39037,2,
 38090,39045,3,Job_TES_animation
 38101,39057,1,Job_Destructible_*
 38102,39058,1,Job_Pick_reference_*
@@ -5175,6 +5247,7 @@ sseid,aeid,confidence,name
 38200,39160,1,
 38201,39161,2,
 38202,39162,1,
+38206,39166,2,
 38212,39172,1,
 38213,39173,1,
 38214,39174,1,
@@ -5209,7 +5282,9 @@ sseid,aeid,confidence,name
 38264,39224,1,
 38300,39268,2,
 38302,39270,2,
+38343,39322,2,
 38359,39342,2,
+38378,39362,2,
 38379,39363,1,
 38380,39364,1,
 38381,39365,1,
@@ -5295,6 +5370,7 @@ sseid,aeid,confidence,name
 38647,39678,1,
 38649,39680,1,
 38652,39683,1,
+38659,39690,2,
 38673,39701,1,
 38676,39704,1,
 38691,39726,1,
@@ -5313,6 +5389,8 @@ sseid,aeid,confidence,name
 38760,39783,3,RE::HighProcessData::SetHeadtrackTarget
 38761,39784,1,
 38775,39800,2,
+38782,39807,2,
+38818,39848,2,
 38831,39861,2,
 38832,39862,2,
 38835,39865,2,
@@ -5326,6 +5404,9 @@ sseid,aeid,confidence,name
 38877,39918,2,
 38878,39919,2,
 38879,39920,2,
+38882,39923,2,
+38889,39930,2,
+38890,39931,2,
 38903,39949,1,
 38904,39950,1,
 38926,39973,1,
@@ -5453,7 +5534,9 @@ sseid,aeid,confidence,name
 39428,40504,3,bool PlayerCharacter::IsInvulnerable()
 39507,40586,3,RE::PlayerCharacter::SetAIDriven
 39568,40654,3,RE::PlayerCharacter::AttemptPickpocket
+39572,40658,2,
 39612,40698,3,"TintMask* PlayerCharacter::GetTintMask(std::int32_t a_type, std::int32_t a_index)"
+39637,40724,2,
 40056,41067,3,RE::LocationDiscovery::GetEventSource
 40060,41071,3,RE::ShoutAttack::GetEventSource
 40287,41296,3,ProcessLists::Update
@@ -5465,10 +5548,25 @@ sseid,aeid,confidence,name
 40297,41307,3,ProcessLists::UpdateHighActorMovement
 40330,41340,3,RE::ProcessLists::StopCombatAndAlarmOnActor
 40354,41367,3,ProcessLists::UpdateHighActors
+40376,41390,2,
+40377,41391,2,
 40396,41410,3,RE::ProcessLists::ClearCachedFactionFightReactions
 40459,41476,3,BeginLowActorUpdate
 40478,41497,3,LockFreeRing2048Push
 40499,41507,3,LockFreeRing2048Pop
+40590,41619,2,
+40594,41623,2,
+40595,41624,2,
+40596,41625,2,
+40597,41626,2,
+40598,41627,2,
+40599,41628,2,
+40600,41629,2,
+40601,41630,2,
+40602,41631,2,
+40603,41632,2,
+40604,41633,2,
+40605,41634,2,
 41104,42183,1,
 41105,42184,1,IMovementSetKeepOffsetFromActor::Func0_*
 41106,42185,1,MovementPlannerAgentKeepOffset::Func11_*
@@ -5892,6 +5990,7 @@ sseid,aeid,confidence,name
 42784,43952,1,Hazard::sub_*
 42785,43953,1,Hazard::sub_*
 42786,43954,1,
+42791,43959,2,
 42796,43964,1,Hazard::Revert_*
 42797,43965,1,BSTEventSink_BSAnimationGraphEvent_::Handle_*
 42799,43967,1,Hazard::sub_*
@@ -5930,6 +6029,9 @@ sseid,aeid,confidence,name
 42903,44083,1,
 42904,44084,1,
 42906,44086,1,
+42911,44091,2,
+42913,44093,2,
+42914,44094,2,
 42983,44166,3,
 42993,44176,1,
 42997,44183,1,Projectile::GetLinearVelocity_*
@@ -6357,6 +6459,8 @@ sseid,aeid,confidence,name
 44873,45909,1,CombatInventoryItemMagicT_gs_T1_T2_ge_::sub_*
 44875,46131,1,CombatInventoryItemMagicT_gs_T1_T2_ge_::sub_*
 44876,45966,1,CombatInventoryItemMagicT_gs_T1_T2_ge_::sub_*
+45570,46870,2,
+45738,47051,2,
 46068,47332,3,
 47741,48842,1,
 47742,48843,1,
@@ -6933,6 +7037,8 @@ sseid,aeid,confidence,name
 51529,52404,3,"void RaceSexMenu::ApplyMaskSliderValue(float a_value, std::uint32_t a_sliderIndex)"
 51530,52405,3,"void RaceSexMenu::ApplyMaskColorSliderValue(std::uint32_t a_value, std::uint32_t a_sliderIndex)"
 51531,52406,3,"void RaceSexMenu::ApplyFaceDetailsSliderValue(float a_value, std::uint32_t a_sliderIndex)"
+51909,52847,2,
+52063,52950,2,
 52081,52971,2,LocalMapMenu::UpdateMarkers
 52181,53073,3,AppendQuestMarkers
 52182,53074,3,TryAddRoutedMarker
@@ -6958,6 +7064,8 @@ sseid,aeid,confidence,name
 52663,53516,1,
 52664,53517,1,
 52667,53520,2,
+52680,53531,1,
+52681,53532,1,
 52682,53535,1,
 52683,53539,1,SkyrimScript::FindActiveEffectFunctor::Visit_*
 52685,53540,1,SkyrimScript::FindActiveEffectFunctor::dtor_*
@@ -6987,6 +7095,7 @@ sseid,aeid,confidence,name
 52750,53593,1,
 52753,53594,1,
 52757,53600,1,
+52801,53634,2,
 52804,53637,2,
 52805,53638,2,
 52806,53639,2,
@@ -7036,6 +7145,7 @@ sseid,aeid,confidence,name
 53105,53915,1,
 53109,53920,1,SkyrimVM::sub_*
 53114,53925,2,
+53118,53929,2,
 53122,53933,1,
 53123,53934,1,SkyrimVM::sub_*
 53125,53936,1,
@@ -7194,6 +7304,7 @@ sseid,aeid,confidence,name
 53814,54618,1,BSScript::NativeFunction0_ActiveEffect_Actor__::HasStub_*
 53815,54619,1,BSScript::NativeFunction0_ActiveEffect_EffectSetting__::HasStub_*
 53840,54638,1,SkyrimScript::AttachAshPileFunctor::LoadImpl_*
+53959,54783,2,
 53961,54785,1,
 53984,54818,1,
 54006,54824,1,
@@ -7556,11 +7667,16 @@ sseid,aeid,confidence,name
 66385,67646,3,RE::BSSoundHandle::FadeOutAndRelease
 66403,67665,3,RE::BSAudioManager::BuildSoundDataFromEditorID
 66841,68088,3,RE::MemoryManager::GetThreadScrapHeap
+66853,68108,1,
+66854,68109,1,
 66859,68115,3,RE::MemoryManager::Allocate
 66860,68116,3,RE::MemoryManager::Reallocate
 66861,68117,3,RE::MemoryManager::Deallocate
 66884,68144,3,RE::ScrapHeap::Allocate
 66885,68146,3,RE::ScrapHeap::Deallocate
+66889,68150,3,RE::ScrapHeap::SetKeepPages
+66911,68166,1,
+66962,68219,1,
 67151,68449,3,RE::BSThreadEvent::InitSDM
 67234,68534,3,QuickLoot::
 67240,68540,3,QuickLoot::
@@ -7579,10 +7695,12 @@ sseid,aeid,confidence,name
 68017,69359,3,FinishAllJobLists
 68022,69383,3,JobList::ctor
 68054,69404,3,JobList::Clear
+68163,69510,2,
 68838,70190,3,RE::NiObject::ProcessClone
 68839,70191,3,RE::NiObject::CreateDeepCopy
 68893,70244,2,"void NiAVObject::CopyTransformAndCollision(NiAVObject* a_target, NiCloningProcess* a_cloning)"
 69139,70500,2,"void NiObjectNET::CopyMembers(NiObjectNET* a_target, NiCloningProcess* a_cloning)"
+69181,70545,2,
 69278,70649,2,"void BSTriShape::CopyMembers(BSTriShape* a_target, NiCloningProcess* a_cloning)"
 69433,70810,3,RE::NiTimeController::LoadBinary
 69434,70811,3,RE::NiTimeController::LinkObject
@@ -7641,6 +7759,9 @@ sseid,aeid,confidence,name
 75460,77245,3,void Renderer::Begin(std::uint32_t a_windowID)
 75507,77299,3,RE::RendererData::CreateRenderTexture
 76017,77850,3,"void ComputePhysicsStepTimes(float a_frameDelta, bool a_complex)"
+76071,77905,2,
+76072,77906,2,
+76084,77918,2,
 76094,77928,3,void bhkWorld::HavokWorldEnterWrite()
 76095,77929,3,void bhkWorld::HavokWorldExitWrite()
 76170,77998,3,RE::NiAVObject::SetCollisionLayer
@@ -7653,8 +7774,11 @@ sseid,aeid,confidence,name
 76679,78551,3,
 76680,78552,3,
 76681,78553,3,
+79946,82083,2,
 80087,82411,3,RE::BSScaleformManager::FileExists
 80176,82196,3,GRefCountNTSImpl::GetWeakProxy
+80196,82216,3,GASRefCountCollector::AddRoot
+80199,82221,3,GASRefCountCollector::Collect
 80200,82223,3,GFxMovieRoot::CreateArray
 80202,82225,3,GFxMovieRoot::CreateFunction
 80204,82227,3,GFxMovieRoot::CreateObject
@@ -7662,6 +7786,7 @@ sseid,aeid,confidence,name
 80206,82229,3,GFxMovieRoot::CreateStringW
 80225,82248,3,GFxValue::ObjectInterface::GetText
 80229,82252,3,GFxValue::ObjectInterface::GotoAndPlay
+80251,82278,3,GRefCountBaseGC<323>::ReleaseFunc
 80274,82297,3,GFxValue::ToString
 80275,82298,3,GFxValue::ObjectInterface::ObjectToString
 80278,82301,3,GFxValue::ObjectInterface::RemoveElements
@@ -8169,6 +8294,15 @@ sseid,aeid,confidence,name
 87805,90173,1,
 87806,90174,1,
 87807,90175,1,
+87919,90292,3,RE::BGSMoviePlayer::OpenMovie
+87936,90319,2,
+87970,90351,2,
+88558,90994,2,
+88939,91393,2,
+89391,91859,3,RE::ObstacleBuildQueue::ctor
+89392,91860,3,RE::ObstacleBuildQueue::dtor
+89395,91863,3,RE::ObstacleBuildQueue::Process
+89413,91884,2,
 89421,91892,1,IMovementInterface::sub_*
 89422,91893,1,IPipelineStageInterface::sub_*
 89424,91895,1,MovementArbiter::sub_*
@@ -8436,6 +8570,7 @@ sseid,aeid,confidence,name
 90847,93413,1,
 90848,93414,1,
 90850,93416,1,
+90938,93512,2,
 90970,93613,1,
 90971,93616,1,
 90972,93619,1,
@@ -8654,15 +8789,21 @@ sseid,aeid,confidence,name
 97469,104253,3,RE::BSScript::Object::DecRef
 97470,104254,2,
 97471,104255,1,
+97472,104256,1,
 97473,104257,1,
 97474,104258,1,
 97475,104259,2,
+97476,104260,1,
 97477,104261,1,
+97478,104262,1,
+97479,104263,1,
+97480,104264,1,
 97481,104265,2,
 97482,104266,2,
 97483,104267,1,SkyrimScript::DataFileHandleReaderWriter::sub_*
 97484,104268,1,
 97485,104269,1,
+97486,104270,1,
 97496,104279,2,
 97497,104285,2,
 97498,104286,2,
@@ -8682,43 +8823,82 @@ sseid,aeid,confidence,name
 97519,104304,1,
 97522,104307,1,
 97525,104310,1,
+97530,104315,2,
+97532,104317,1,
+97534,104319,3,
 97535,104320,1,
 97536,104321,1,
-97692,104434,1,
-97696,104438,1,
-97697,104439,1,
-97698,104440,1,
-97699,104441,1,
-97707,104451,1,
-97708,104452,1,
-97709,104454,1,BSScript::ErrorLogger::Func0_*
+97538,104323,2,
+97539,104324,2,
+97540,104325,2,
+97549,104331,2,
+97550,104332,1,
+97551,104333,3,
+97559,104342,3,
+97604,104352,2,
+97605,104354,2,
+97688,104430,3,
+97689,104431,3,
+97690,104432,3,
+97691,104433,3,
+97692,104434,3,
+97693,104435,3,
+97694,104436,3,
+97695,104437,3,
+97696,104438,3,
+97697,104439,3,
+97698,104440,3,
+97699,104441,3,
+97700,104442,3,
+97701,104444,3,
+97702,104445,3,
+97703,104446,3,
+97704,104447,3,
+97707,104451,3,
+97708,104452,3,
+97709,104454,3,BSScript::ErrorLogger::Func0_*
 97710,105035,1,
-97717,104456,1,
+97717,104456,3,
+97718,104457,3,
+97719,104458,3,
 97724,104463,2,
+97725,104464,1,
 97726,104465,1,
 97727,104466,1,
 97728,104467,1,
 97729,104468,1,
 97730,104469,1,
+97731,104470,1,
 97733,104471,1,
 97734,104472,1,BSScript::IStackCallbackFunctor::Func2_*
 97735,104473,1,
+97736,104474,1,
+97737,104475,2,
 97739,104477,2,
 97740,104478,1,
 97741,104479,1,
 97742,104480,3,RE::BSScript::Stack::Dtor
+97743,104481,2,
+97744,104482,2,
 97745,104483,1,
 97746,104484,3,RE::BSScript::Stack::GetStackFrameVariable
 97750,104488,2,
 97752,104490,1,
 97753,104491,2,
 97754,104492,1,
+97755,104494,2,
 97756,104495,1,
+97760,104500,3,
 97763,104505,1,
 97765,104507,1,
 97766,104508,1,
 97767,104509,1,BSScript::UnlinkedTypes::Function::ConvertTypeFunctor::Func0_*
 97769,104511,1,
+97771,104513,1,
+97773,104502,1,
+97774,104515,2,
+97777,104517,1,
+97778,104518,1,
 97780,104519,2,
 97781,104520,2,
 97782,104521,2,
@@ -8736,17 +8916,24 @@ sseid,aeid,confidence,name
 97799,104536,1,
 97800,104544,1,
 97801,104545,2,
+97802,104546,1,
+97803,104547,1,
 97804,104548,2,
 97806,104550,2,
 97807,104551,2,
 97809,104553,2,
+97810,104554,1,
 97811,104555,1,
 97812,104556,1,
 97813,104557,1,
+97814,104558,1,
 97815,104559,1,BSScript::ByteCode::PackedInstructionStream::InstructionFunctor::Func0_*
 97817,104560,1,
 97818,104561,2,
 97819,104563,1,
+97820,104564,1,
+97843,104587,3,
+97902,104631,3,
 97904,104632,1,BSScript::NF_util::NativeFunctionBase::GetName_*
 97905,104633,1,BSScript::NF_util::NativeFunctionBase::GetObjectTypeName_*
 97906,104634,1,BSScript::NF_util::NativeFunctionBase::GetStateName_*
@@ -8761,7 +8948,10 @@ sseid,aeid,confidence,name
 97918,104646,1,BSScript::NF_util::NativeFunctionBase::GetSourceFilename_*
 97919,104647,1,BSScript::NF_util::NativeFunctionBase::TranslateIPToLineNumber_*
 97920,104648,1,BSScript__NF_util__NativeFunctionBase::GetVarNameForStackIndex_141250770
+97933,104663,3,
+97934,104664,3,
 97935,104665,1,
+97936,104666,3,
 97938,104669,1,
 97944,104676,1,
 97945,104677,1,
@@ -8785,7 +8975,7 @@ sseid,aeid,confidence,name
 97982,104716,1,BSScript__Internal__NativeFunctionStub::GetSourceFilename_141253630
 97985,104719,1,BSScript::Internal::NativeFunctionStub::CanBeCalledFromTasklets_*
 97986,104720,1,BSScript::Internal::NativeFunctionStub::SetCallableFromTasklets_*
-97987,104721,1,
+97987,104721,3,
 97988,104722,1,
 98016,104746,1,
 98030,104755,1,
@@ -8811,7 +9001,7 @@ sseid,aeid,confidence,name
 98064,104787,2,
 98065,104788,2,
 98067,104790,2,
-98068,104791,2,
+98068,104791,3,
 98069,104792,2,
 98070,104793,2,
 98071,104794,2,
@@ -8854,6 +9044,7 @@ sseid,aeid,confidence,name
 98118,104841,2,
 98119,104842,2,
 98120,104843,2,
+98124,104847,2,
 98125,104848,1,BSScript::Internal::VirtualMachine::sub_*
 98126,104849,1,BSScript__Internal__VirtualMachine::sub_141261350
 98127,104850,1,BSScript__Internal__VirtualMachine::sub_141261600
@@ -8865,6 +9056,7 @@ sseid,aeid,confidence,name
 98137,104860,1,BSScript__Internal__VirtualMachine::sub_141263940
 98148,104872,1,
 98150,104874,1,
+98152,104876,1,
 98166,104890,1,BSScript::Internal::VirtualMachine::sub_*
 98169,104893,2,
 98170,104894,2,
@@ -8882,6 +9074,8 @@ sseid,aeid,confidence,name
 98318,105037,1,
 98367,105060,1,
 98368,105131,2,
+98370,105062,3,
+98381,105067,3,
 98383,105069,1,
 98384,105070,1,
 98385,105071,1,BSTCommonStaticMessageQueue_gs_T1_T2_ge_::sub_141273050
@@ -8917,6 +9111,7 @@ sseid,aeid,confidence,name
 98492,105148,1,
 98520,105176,1,BSScript__Internal__CodeTasklet::VMProcess_141278110
 98522,105178,1,BSScript__Internal__CodeTasklet::sub_141278740
+98523,105179,2,
 98525,105181,2,
 98526,105182,1,BSScript::Internal::CodeTasklet::sub_*
 98527,105183,2,
@@ -8962,12 +9157,15 @@ sseid,aeid,confidence,name
 98636,105291,1,
 98637,105292,1,
 98638,105293,1,
+98639,105294,3,
 98641,105296,1,
 98642,105297,1,
 98643,105298,1,
 98644,105299,1,
 98645,105300,1,
+98647,105302,2,
 98649,105304,1,
+98651,105306,3,
 98652,105307,1,
 98660,105317,1,BSScript__UnlinkedTypes__anonymous_namespace__BuildInstructionOffsetMapFunctor::Func2_141285190
 98661,105318,1,BSScript::UnlinkedTypes::BuildInstructionOffsetMapFunctor::Func1_*
@@ -8975,19 +9173,51 @@ sseid,aeid,confidence,name
 98665,105323,1,BSScript::UnlinkedTypes::CollectStringsFunctor::Func2_*
 98666,105324,1,BSScript::UnlinkedTypes::CollectStringsFunctor::Func1_*
 98672,105329,1,
+98674,105330,3,
+98680,105338,1,
 98687,105349,1,BSScript::UnlinkedTypes::WriteInstructionsFunctor::Func0_*
 98692,105352,1,
 98695,105355,1,
 98696,105356,1,
 98697,105357,1,
 98698,105358,1,
+98700,105360,1,
 98701,105361,1,
+98702,105362,1,
 98703,105363,1,
+98704,105364,1,
 98705,105366,1,
+98706,105367,1,
+98707,105368,1,
+98708,105370,1,
 98714,105377,1,
 98715,105378,1,
+98716,105379,2,
+98717,105380,2,
 98719,105382,1,BSScript__LinkerProcessor::sub_141288080
+98720,105383,2,
 98721,105384,1,BSScript__LinkerProcessor::sub_141288890
+98722,105385,2,
+98723,105386,2,
+98724,105387,2,
+98726,105389,2,
+98727,105390,2,
+98728,105391,2,
+98729,105392,2,
+98732,105394,2,
+98734,105396,2,
+98735,105397,2,
+98736,105398,2,
+98738,105400,2,
+98757,105408,1,
+98769,105427,2,
+98770,105428,2,
+98771,105429,2,
+98773,105431,2,
+98810,105447,2,
+98812,105449,1,
+98813,105450,2,
+98814,105451,1,
 98849,105486,1,BSFadeNode::sub_*
 98850,105487,1,BSFadeNode::sub_*
 98851,105488,1,BSFadeNode::sub_*
@@ -9089,7 +9319,12 @@ sseid,aeid,confidence,name
 100110,106817,3,RE::BSLightingShaderMaterialLODLandscape::Ctor
 100118,106825,3,RE::BSLightingShaderMaterialSnow::Ctor
 100125,106832,3,RE::BSLightingShaderMaterialMultiLayerParallax::Ctor
+100403,107121,2,
+100405,107123,2,
+100406,107124,2,
 100421,107139,3,RE::Main::RenderDepth
+100427,107145,2,
+100526,107252,2,
 100583,107323,3,SetLODBlendOffsetConstant
 100747,107528,1,BSEffectShader::Func7_*
 100748,107529,1,BSEffectShader::sub_*
@@ -9117,7 +9352,7 @@ sseid,aeid,confidence,name
 100820,107604,1,BSShadowParabolicLight::sub_*
 100836,107624,1,
 100837,107625,1,
-100838,107626,1,
+100838,107626,3,"void BSBatchRenderer::GeometryGroup::AppendPass(RE::BSRenderPass* a_pass, bool a_front)"
 100840,107630,1,
 100841,107631,1,
 100847,107637,1,
@@ -9132,8 +9367,8 @@ sseid,aeid,confidence,name
 100860,107653,1,
 100862,107656,1,
 100864,107659,1,
-100872,107668,1,BSBatchRenderer::sub_*
-100873,107669,1,BSBatchRenderer::sub_*
+100872,107668,3,"void BSBatchRenderer::AppendPassToGeometryGroup(RE::BSRenderPass* a_pass, std::int32_t a_groupIndex, bool a_front)"
+100873,107669,3,"void BSBatchRenderer::AppendPassToAlphaGroup(RE::BSRenderPass* a_pass, BSBatchRenderer::GeometryGroup* a_group)"
 100874,107670,1,
 100879,107675,1,
 100880,107677,1,

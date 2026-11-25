@@ -1,3 +1,42 @@
+# [0.310.0](https://github.com/alandtse/skyrim_vr_address_library/compare/v0.309.0...v0.310.0) (2026-11-24)
+
+
+### Features
+
+* add HandlePolicy promotion helper ids ([#374](https://github.com/alandtse/skyrim_vr_address_library/issues/374)) ([8302672](https://github.com/alandtse/skyrim_vr_address_library/commit/830267267e039bf6c61b8f7ae1262b5575173f6e))
+* add Papyrus Object and Stack ids ([#377](https://github.com/alandtse/skyrim_vr_address_library/issues/377)) ([01c180d](https://github.com/alandtse/skyrim_vr_address_library/commit/01c180d240d1740df92232f888a0521f7e2440f6))
+
+# [0.309.0](https://github.com/alandtse/skyrim_vr_address_library/compare/v0.308.0...v0.309.0) (2026-11-23)
+
+
+### Features
+
+* add alpha sort and peek ids ([#372](https://github.com/alandtse/skyrim_vr_address_library/issues/372)) ([4b38d73](https://github.com/alandtse/skyrim_vr_address_library/commit/4b38d731c9502ad495eb1c4620ee05cf1be9fedc))
+* add LinkerProcessor::LinkClass and PapyrusFinishLinking addresses ([#365](https://github.com/alandtse/skyrim_vr_address_library/issues/365)) ([7418834](https://github.com/alandtse/skyrim_vr_address_library/commit/74188344312f03cd3f614479d6faccd74853c737))
+* add map travel helper and text mappings ([#371](https://github.com/alandtse/skyrim_vr_address_library/issues/371)) ([096f584](https://github.com/alandtse/skyrim_vr_address_library/commit/096f58477dc659058a00127b83e9531d65a9af59))
+* add travel package ids ([#370](https://github.com/alandtse/skyrim_vr_address_library/issues/370)) ([10cc062](https://github.com/alandtse/skyrim_vr_address_library/commit/10cc062e282fe1116e209421d58d07be04d5e740))
+
+# [0.308.0](https://github.com/alandtse/skyrim_vr_address_library/compare/v0.307.0...v0.308.0) (2026-11-22)
+
+
+### Features
+
+* add GetFunctionCallInfo ids ([#366](https://github.com/alandtse/skyrim_vr_address_library/issues/366)) ([4c31a3c](https://github.com/alandtse/skyrim_vr_address_library/commit/4c31a3c14a42290282fb19e1177153298fa75279))
+* add main init and draw helper ids ([#368](https://github.com/alandtse/skyrim_vr_address_library/issues/368)) ([b7bb3e7](https://github.com/alandtse/skyrim_vr_address_library/commit/b7bb3e7161be10d2a39990ce20086b3e87ca5af1))
+* add main loop callee ids ([#367](https://github.com/alandtse/skyrim_vr_address_library/issues/367)) ([875d4ea](https://github.com/alandtse/skyrim_vr_address_library/commit/875d4eab4aca2f12add39fc4dcb199428d3c151d))
+* add Papyrus linker and stack ids ([#369](https://github.com/alandtse/skyrim_vr_address_library/issues/369)) ([5fd6adc](https://github.com/alandtse/skyrim_vr_address_library/commit/5fd6adc6788ffe9d1414f95b6e117d0d17bdb878))
+* add type info and linker ids ([#364](https://github.com/alandtse/skyrim_vr_address_library/issues/364)) ([fe2fa32](https://github.com/alandtse/skyrim_vr_address_library/commit/fe2fa3221f3c0f5381920e35f63293fe81d2dbc6))
+
+# [0.307.0](https://github.com/alandtse/skyrim_vr_address_library/compare/v0.306.0...v0.307.0) (2026-11-20)
+
+
+### Features
+
+* add GC collector and CraftingMenu dtor ids ([#360](https://github.com/alandtse/skyrim_vr_address_library/issues/360)) ([a0d52bd](https://github.com/alandtse/skyrim_vr_address_library/commit/a0d52bd97602c87ae428704710afec6c3ead6116))
+* add geometry group append ids ([#361](https://github.com/alandtse/skyrim_vr_address_library/issues/361)) ([4e9de5c](https://github.com/alandtse/skyrim_vr_address_library/commit/4e9de5ca6e0512f1fa6b972ca06131677f1d706e))
+* add script loader and save string ids ([#362](https://github.com/alandtse/skyrim_vr_address_library/issues/362)) ([71b117a](https://github.com/alandtse/skyrim_vr_address_library/commit/71b117ae970d24242b4706fc749c1b604bea5c58))
+* add TypeInfo display name id ([#363](https://github.com/alandtse/skyrim_vr_address_library/issues/363)) ([a207134](https://github.com/alandtse/skyrim_vr_address_library/commit/a2071345fca84ef108c3329e7f83ddf5f595229e))
+
 # [0.306.0](https://github.com/alandtse/skyrim_vr_address_library/compare/v0.305.0...v0.306.0) (2026-11-19)
 
 
