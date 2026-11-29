@@ -3585,6 +3585,8 @@ sseid,aeid,confidence,name
 25212,25740,1,
 25213,25741,1,
 25482,26022,3,RE::NiAVObject::GetCollisionObject
+25673,26216,3,bool SkySound::TryResetTimer(uint32_t a_delayMS)
+25674,26217,3,void SkySound::Update(float a_volume)
 25684,26231,3,papyrus_extender::events::game::weatherevent::target_0x416
 25686,26233,3,RE::Sky::GetFog
 25822,26379,3,RE::AIForumulas::ComputePickpocketSuccess
@@ -4169,8 +4171,10 @@ sseid,aeid,confidence,name
 29376,30224,1,
 29386,30235,1,
 29391,30241,1,
+29394,30245,1,
 29395,30246,1,
 29396,30247,1,
+29430,30288,1,
 29530,30379,1,NavMeshInfoMap::SetAltered_*
 29531,30380,1,NavMeshInfoMap::InitItemImpl_*
 29536,30385,1,BSNavmeshInfoMap::GetAllNavMeshInfo_*
@@ -4184,26 +4188,62 @@ sseid,aeid,confidence,name
 29606,30286,1,
 29609,30441,1,
 29611,30443,1,NavMeshObstacleManager::sub_*
+29612,30444,1,
+29613,30445,1,
 29616,30448,1,NavMeshObstacleManager::sub_*
 29618,30450,1,NavMeshObstacleManager::sub_*
+29619,30451,1,
 29620,30452,1,
+29621,30453,1,
+29624,30456,1,
 29626,30458,1,
+29627,30459,1,
 29628,30460,1,NavMeshObstacleManager::sub_*
+29629,30461,1,
+29630,30462,1,
 29631,30463,1,NavMeshObstacleManager::sub_*
+29632,30465,1,
+29633,30466,1,
 29634,30467,1,NavMeshObstacleManager::sub_*
+29635,30468,1,
+29636,30469,1,
 29637,30470,1,NavMeshObstacleManager::sub_*
 29638,30471,1,NavMeshObstacleManager::sub_*
 29639,30472,1,NavMeshObstacleManager::sub_*
+29640,30473,1,
+29643,30476,1,
+29644,30477,1,
+29646,30479,1,
+29647,30480,1,
+29648,30481,1,
+29649,30482,1,
+29651,30484,1,
+29672,30590,1,
+29673,30556,1,
+29674,30557,1,
+29681,30519,1,
+29684,30522,1,
+29685,30523,1,
+29686,30524,1,
+29687,30525,1,
+29689,30527,1,
+29741,30575,1,
 29753,30576,1,NavMeshObstacleManager::sub_*
 29754,30577,1,
+29755,30578,1,
+29760,30579,1,
 29761,30580,1,
 29762,30581,1,
 29763,30582,1,
 29764,30583,1,
 29765,30584,2,
+29772,30521,1,
+29793,30609,1,
 29795,30612,1,ObstacleTaskData::Func2_*
+29796,30613,1,
 29797,30614,1,ObstacleTaskData::sub_*
 29799,30616,1,
+29801,30618,1,
 29802,30619,1,
 29813,30629,1,Pathing::Func6_*
 29814,30630,1,Pathing::Func5_*
@@ -7650,6 +7690,10 @@ sseid,aeid,confidence,name
 58602,59252,3,
 58604,59254,3,
 59887,60624,3,
+60090,60840,1,
+60091,60841,1,
+60092,60842,1,
+60093,60843,1,
 60097,60850,3,void hkpEntity::Deactivate()
 60100,60853,3,void hkpEntity::IsActive(bool* a_out)
 60502,61314,3,RE::hkpWorld::AddPhantom
@@ -7696,6 +7740,7 @@ sseid,aeid,confidence,name
 68022,69383,3,JobList::ctor
 68054,69404,3,JobList::Clear
 68163,69510,2,
+68471,69822,1,
 68838,70190,3,RE::NiObject::ProcessClone
 68839,70191,3,RE::NiObject::CreateDeepCopy
 68893,70244,2,"void NiAVObject::CopyTransformAndCollision(NiAVObject* a_target, NiCloningProcess* a_cloning)"
@@ -8298,7 +8343,20 @@ sseid,aeid,confidence,name
 87936,90319,2,
 87970,90351,2,
 88558,90994,2,
+88631,91061,1,
+88706,91150,1,
+88707,91151,1,
+88716,91167,1,
+88717,91168,1,
+88724,91176,1,
+88778,91224,1,
 88939,91393,2,
+88946,91401,1,
+88947,91402,1,
+88948,91403,1,
+88949,91404,1,
+88974,91429,1,
+88980,91435,1,
 89391,91859,3,RE::ObstacleBuildQueue::ctor
 89392,91860,3,RE::ObstacleBuildQueue::dtor
 89395,91863,3,RE::ObstacleBuildQueue::Process
@@ -8882,6 +8940,7 @@ sseid,aeid,confidence,name
 97744,104482,2,
 97745,104483,1,
 97746,104484,3,RE::BSScript::Stack::GetStackFrameVariable
+97748,104486,1,
 97750,104488,2,
 97752,104490,1,
 97753,104491,2,
@@ -9158,6 +9217,7 @@ sseid,aeid,confidence,name
 98637,105292,1,
 98638,105293,1,
 98639,105294,3,
+98640,105295,1,
 98641,105296,1,
 98642,105297,1,
 98643,105298,1,
@@ -9324,6 +9384,7 @@ sseid,aeid,confidence,name
 100406,107124,2,
 100421,107139,3,RE::Main::RenderDepth
 100427,107145,2,
+100465,107183,3,"void ImageSpaceEffectHDR::Render(BSTriShape* a_shape, ImageSpaceEffectParam* a_param)"
 100526,107252,2,
 100583,107323,3,SetLODBlendOffsetConstant
 100747,107528,1,BSEffectShader::Func7_*
@@ -20103,6 +20164,7 @@ sseid,aeid,confidence,name
 514182,400331,3,RE::BSFaceGenManager::GetSingleton
 514185,400335,3,gTESLODBlendFlagsPending_141ebeb51
 514186,400336,3,gLoadingMenuShown_141ebeb52
+514282,400442,1,
 514290,400450,3,RE::TESWaterSystem::GetSingleton
 514292,400452,3,RE::BGSGrassManager::GetSingleton
 514317,400477,3,PlayerRegionState* GetSingleton()
@@ -20124,6 +20186,7 @@ sseid,aeid,confidence,name
 515446,401585,3,RE::CrosshairPickData::GetSingleton
 516573,402775,3,RE::BSScaleformManager::Singleton
 516940,403447,3,RE::Main::QFrameAnimTime
+517047,403555,3,BSShaderMaterialHashMap* gBSShaderMaterialHashMap
 517051,403559,3,RE::Inventory3DManager::GetSingleton?
 517052,403560,3,RE::UIRenderManager::singleton
 517160,403693,3,PlayerRegionState g_PlayerRegionState
@@ -20956,7 +21019,7 @@ sseid,aeid,confidence,name
 528103,415048,3,RE::NiRTTI_BSTextureSet
 528104,415049,3,RE::NiRTTI_BSShaderTextureSet
 528105,415050,1,
-528109,415054,1,
+528109,415054,3,int32_t gHDRAdaptedLuminanceSwap
 528110,415055,1,
 528111,415056,1,
 528113,415058,1,
