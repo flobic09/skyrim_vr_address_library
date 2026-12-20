@@ -134,6 +134,8 @@ id,sse,vr,status,name
 11363,0x140105bd0,0x1401161c0,2,void SpellItem::LoadChunkDataPostProcess(TESFile* a_mod)
 11379,0x1401060b0,0x1401166a0,2,"const char* ConcreteFormFactory<SpellItem,22>::GetFormName()"
 11381,0x1401060d0,0x1401166c0,2,"const char* ConcreteObjectFormFactory<SpellItem,22,15,2>::GetObjectName()"
+11389,0x1401062e0,0x1401168d0,3,bool ContainerItemExtra::IsDefault()
+11390,0x140106450,0x140116a40,3,"void ContainerItemExtra::ApplyTo(ExtraDataList* a_extraList, TESForm* a_object)"
 11399,0x140106690,0x140116c80,2,bool ExtraCellMusicType::IsNotEqual(const BSExtraData* a_rhs)
 11401,0x1401066c0,0x140116cb0,2,bool ExtraCellAcousticSpace::IsNotEqual(const BSExtraData* a_rhs)
 11403,0x1401066f0,0x140116ce0,2,bool ExtraCellSkyRegion::IsNotEqual(const BSExtraData* a_rhs)
@@ -144,6 +146,8 @@ id,sse,vr,status,name
 11438,0x1401076d0,0x140117cc0,4,void ExtraDataList::dtor (ExtraDataList * a_this)
 11452,0x14010cc40,0x14011d220,3,bool ExtraDataList::IsInventoryStackable(bool a_ignoreWorn) const
 11463,0x14010DAE0,0x14011e0c0,3,BSExtraDataList::SetOwnerForm
+11464,0x14010dc30,0x14011e210,3,void ExtraDataList::SetGlobal(TESGlobal* a_global)
+11465,0x14010dd60,0x14011e340,3,void ExtraDataList::SetRank(std::int32_t a_rank)
 11466,0x14010de90,0x14011e470,4,ExtraDataList::SetWorn
 11470,0x14010e420,0x14011ea00,4,ExtraDataList::SetHealth
 11471,0x14010e570,0x14011eb50,4,"void SetCount_14010E570 (BSExtraDataList * param_1, ushort a_count)"
@@ -484,6 +488,7 @@ id,sse,vr,status,name
 14655,0x14019b4e0,0x1401ab210,2,void TESModelTextureSwap::CopyComponent(BaseFormComponent* a_rhs)
 14690,0x14019c8e0,0x1401ac610,2,void TESProduceForm::CopyComponent(BaseFormComponent* rhs)
 14691,0x14019c940,0x1401ac670,2,void TESProduceForm::InitComponent(TESForm* a_owner)
+14692,0x14019ca00,0x1401ac730,3,"bool TESProduceForm::Harvest(TESObjectREFR* a_ref, TESObjectREFR* a_activator)"
 14704,0x14019d510,0x1401ad250,3,BSTEventSource<TESHarvestedEvent::ItemHarvested>* TESHarvestedEvent::GetEventSource()
 14714,0x14019d9e0,0x1401ad720,2,void TESQualityForm::CopyComponent(BaseFormComponent* a_rhs)
 14719,0x14019dac0,0x1401ad800,2,void TESRaceForm::CopyComponent(BaseFormComponent* a_rhs)
@@ -613,7 +618,9 @@ id,sse,vr,status,name
 15866,0x1401e6690,0x1401f7250,3,InventoryEntryData* InventoryChanges::GetInventoryItemAt(std::int32_t a_index)
 15868,0x1401e7310,0x1401f7ed0,3,std::int16_t InventoryChanges::GetItemCount(TESBoundObject* a_obj)
 15878,0x1401e7ba0,0x1401f8710,4,"void InventoryChanges::RemoveAllItems(TESObjectREFR* a_ref, TESObjectREFR* a_moveToRef, bool a_arg4, bool a_keepOwnership, bool a_arg6)"
+15880,0x1401e8ca0,0x1401f9810,3,"void InventoryChanges::RemoveStolenItems(TESObjectREFR* a_holder, TESObjectREFR* a_moveToRef, TESForm* a_owner, bool a_arg5, bool a_showMessage)"
 15883,0x1401e9130,0x1401f9ca0,4,float InventoryChanges::GetInventoryWeight()
+15887,0x1401e9900,0x1401fa470,3,
 15889,0x1401e9d90,0x1401fa900,3,void InventoryChanges::InitLeveledItems()
 15890,0x1401ea020,0x1401fab90,3,void InventoryChanges::InitFromContainerExtra()
 15902,0x1401ec310,0x1401fce80,4,InventoryChanges::Save
@@ -1454,6 +1461,7 @@ id,sse,vr,status,name
 21167,0x1402dcf30,0x1402ee440,4,Actor::HasPerk
 21187,0x1402DDA40,0x1402EEF50,2,"bool HasKeyword_1402DDA40(TESObjectREFR *a1, int64 a2, int64 a3, double* a4)"
 21211,0x1402deab0,0x1402effc0,3,po3tweaks::IsFurnitureAnimeTypeFix::IsFurnitureAnimType
+21247,0x1402e04f0,0x1402f1a00,3,"bool GameFunc__native::CanPayCrimeGold(TESObjectREFR* a_this, TESFaction* a_faction, void* unused, double& result)"
 21322,0x1402e3820,0x1402f4d30,3,"bool GameFunc__native::IsPlayerInRegion(TESObjectREFR* a_this, TESRegion* a_region, void* unused, double& result)"
 21344,0x1402e4380,0x1402f5880,3,bool Sky::IsRaining()
 21345,0x1402e4400,0x1402f5900,3,bool Sky::IsSnowing()
@@ -3266,6 +3274,7 @@ id,sse,vr,status,name
 31451,0x1404ca620,0x1404da7c0,4,void TESWaterReflections::Dtor()
 31487,0x1404cb7f0,0x1404db990,3,BuildAssaultActorStoryEventParams
 31488,0x1404cba00,0x1404dbba0,3,BuildKillActorStoryEventParams
+31509,0x1404cc4b0,0x1404dc650,3,"void* ConstructPayFineStoryEvent(void* a_event, TESObjectREFR* a_criminal, TESObjectREFR* a_guard, TESFaction* a_crimeGroup, std::int32_t a_crimeGold)"
 31518,0x1404cc890,0x1404dca30,3,BuildPlayerAddItemStoryEventParams
 31519,0x1404ccb10,0x1404dccb0,3,BuildArrestStoryEventParams
 31520,0x1404ccd20,0x1404dcec0,3,BuildBribeStoryEventParams
@@ -4601,12 +4610,14 @@ id,sse,vr,status,name
 39535,0x1406b0570,0x1406d3770,3,RE::PlayerCharacter::OnUpdateCrosshairText
 39568,0x1406b2530,0x1406d58a0,3,"bool PlayerCharacter::AttemptPickpocket(TESObjectREFR* a_containerRef, InventoryEntryData* a_entry, std::int32_t a_number, bool a_fromContainer)"
 39572,0x1406b2e90,0x1406d6200,2,bool PlayerCharacter::IsServingJailTime()
+39573,0x1406b2eb0,0x1406d6220,3,"void PlayerCharacter::PayFine(TESFaction* a_faction, bool a_goToJail, bool a_removeStolenItems)"
 39574,0x1406b3110,0x1406d6480,4,"void PlayerCharacter::SetEscaping(bool a_flag, bool a_escaped)"
 39577,0x1406b34e0,0x1406d6850,4,RE::PlayerCharacter::WeaponSwingCallBack_1406B34E0
 39578,0x1406b35c0,0x1406d6930,2,NiPoint3 PlayerCharacter::GetLookingAtLocation()
 39584,0x1406b3a50,0x1406d6dc0,3,RE::PlayerCharacter::IsAllowedToTakeItemWithValue
 39612,0x1406b52a0,0x1406d8580,3,"TintMask* PlayerCharacter::GetTintMask(std::int32_t a_type, std::int32_t a_index)"
 39614,0x1406b5450,0x1406d8730,3,RE::PlayerCharacter::GetNumTints
+39623,0x1406b5870,0x1406d8b50,3,void PlayerCharacter::ClearCurrentPrisonFaction()
 39630,0x1406b5dc0,0x1406d90e0,3,bool TESObjectREFR::IsInMountBlockedWorldspace()
 39637,0x1406b6090,0x1406d93b0,2,NiPoint2 PlayerCharacter::GetGridUpdatePosition()
 39641,0x1406b63c0,0x1406d9690,3,bool IsFlyingMountFastTravelCruiseEnabled()
@@ -10040,6 +10051,7 @@ id,sse,vr,status,name
 74724,0x140d4dc00,0x140d96ae0,2,bool BSBodyMorphOffsetsExtraData::RegisterStreamables(NiStream& a_stream)
 74725,0x140d4dc10,0x140d96af0,2,void BSBodyMorphOffsetsExtraData::SaveBinary(NiStream& a_stream)
 74726,0x140d4dcb0,0x140d96b90,2,bool BSBodyMorphOffsetsExtraData::IsEqual(NiObject* a_object)
+74735,0x140d4e060,0x140d96f40,3,"void ShareTriShapeVertexBuffer(void* a_renderer, BSGraphics::TriShape* a_dest, BSGraphics::VertexBufferData* a_source)"
 74737,0x140d4e1e0,0x140d970c0,2,NiObject* BSBehaviorGraphExtraData::CreateClone(NiCloningProcess& a_cloning)
 74738,0x140d4e200,0x140d970e0,2,void BSBehaviorGraphExtraData::LoadBinary(NiStream& a_stream)
 74740,0x140d4e280,0x140d97160,2,bool BSBehaviorGraphExtraData::RegisterStreamables(NiStream& a_stream)
@@ -10296,16 +10308,31 @@ id,sse,vr,status,name
 75462,0x140d6a330,0x140dbbe60,3,"void Renderer::UpdateRenderTargetsAndStates (BSGraphics::Renderer * param_1, bool param_2)"
 75469,0x140d6aca0,0x140dbc860,3,CreateDepthStencilRenderTarget
 75472,0x140d6b210,0x140dbce30,3,"void UpdateCameraData (undefined8 param_1, byte param_2)"
+75473,0x140d6b8d0,0x140dbd5f0,3,"BSGraphics::TriShape* BSGraphics::Renderer::CreateTriShape(NiStream* a_stream, std::uint64_t a_vertexDesc, std::int32_t a_vertexCount, std::uint32_t a_indexCount)"
+75474,0x140d6bb10,0x140dbd830,3,"BSGraphics::TriShape* BSGraphics::Renderer::CreateTriShapeFromData(void* a_vertexData, std::uint32_t a_vertexBytes, std::uint64_t a_vertexDesc, void* a_indexData, std::uint32_t a_indexCount)"
 75475,0x140d6bd10,0x140dbda30,4,"BSGraphics::TriShape* CreateTriShapeRendererData(BSGraphics::Renderer* a_renderer, void* a_vertexData, std::uint32_t a_sizeBytes, std::uint64_t a_vertexDesc, void* a_sharedIndexBuffer)"
+75476,0x140d6be60,0x140dbdb80,3,"BSGraphics::TriShape* BSGraphics::Renderer::CreateTriShapeSharingVertexBuffer(BSGraphics::VertexBufferData* a_source, std::uint64_t a_vertexDesc, void* a_indexData, std::uint32_t a_indexCount)"
 75477,0x140d6bfe0,0x140dbdd00,3,"void BSGraphics::Renderer::DrawIndexedTriangleList(void* a_buffers, uint32_t a_startIndex, uint32_t a_triangleCount)"
 75479,0x140d6c1e0,0x140dbdf60,3,"void BSGraphics::Renderer::DrawIndexedInstancedTriangles(void* a_buffers, uint32_t a_startIndex, int32_t a_triangleCount, int32_t a_instanceCount, uint64_t a_vertexDesc, void* a_secondaryStream)"
 75480,0x140d6c320,0x140dbe0d0,4,void BSGraphics::TriShape::Release(BSGraphics::TriShape* a_this)
+75481,0x140d6c3a0,0x140dbe150,3,"BSGraphics::DynamicTriShape* BSGraphics::Renderer::CreateDynamicTriShape(NiStream* a_stream, std::uint64_t a_vertexDesc, std::int32_t a_vertexCount, std::uint32_t a_indexCount)"
+75482,0x140d6c600,0x140dbe3b0,3,"BSGraphics::DynamicTriShape* BSGraphics::Renderer::CreateDynamicTriShapeFromData(void* a_vertexData, std::int32_t a_vertexBytes, std::uint64_t a_vertexDesc, std::int32_t a_vertexCount, void* a_indexData, std::uint32_t a_indexCount)"
 75484,0x140d6c8a0,0x140dbe650,3,"void* BSGraphics::Renderer::MapDynamicBuffer(std::uint32_t a_size, std::uint32_t* a_outOffset)"
 75486,0x140d6ca10,0x140dbe7c0,3,"void* BSGraphics::Renderer::MapDynamicShapeBuffer(void* a_unused0, void* a_shape, void* a_unused1, std::uint32_t a_size)"
 75487,0x140d6ca30,0x140dbe7e0,3,void BSGraphics::Renderer::UnmapDynamicBuffer()
+75492,0x140d6d140,0x140dbeea0,3,void BSGraphics::Renderer::ReleaseDynamicTriShape(BSGraphics::DynamicTriShape* a_shape)
+75493,0x140d6d1d0,0x140dbef30,3,"BSGraphics::LineShape* BSGraphics::Renderer::CreateLineShape(void* a_vertexData, std::uint32_t a_vertexBytes, std::uint64_t a_vertexDesc, std::uint64_t a_param5, void* a_indexData, std::int32_t a_indexCount)"
+75495,0x140d6d410,0x140dbf1a0,3,void BSGraphics::Renderer::ReleaseLineShape(BSGraphics::LineShape* a_shape)
+75496,0x140d6d4a0,0x140dbf230,3,"BSGraphics::DynamicLineShape* BSGraphics::Renderer::CreateDynamicLineShape(void* a_vertexData, std::int32_t a_vertexBytes, std::uint64_t a_vertexDesc, std::int32_t a_vertexCount, void* a_indexData, std::int32_t a_indexCount)"
+75501,0x140d6d890,0x140dbf680,3,void BSGraphics::Renderer::ReleaseDynamicLineShape(BSGraphics::DynamicLineShape* a_shape)
+75502,0x140d6d920,0x140dbf710,3,"BSGraphics::VertexBufferData* BSGraphics::Renderer::CreateVertexBufferData(std::uint32_t a_size, void* a_data)"
 75503,0x140d6da10,0x140dbf800,4,"void* CreateIndexBuffer(BSGraphics::Renderer* a_renderer, std::uint32_t a_indexCount, std::uint16_t* a_indices)"
+75506,0x140d6db00,0x140dbf8f0,3,void BSGraphics::Renderer::DestroyVertexBufferData(BSGraphics::VertexBufferData* a_data)
 75507,0x140d6dbc0,0x140dbf9b0,3,"NiTexture::RendererData* BSRenderManager::CreateRenderTexture(std::uint32_t a_width, std::uint32_t a_height)"
+75509,0x140d6dd70,0x140dbfb60,3,BSGraphics::Texture* BSGraphics::Renderer::CreateTextureFromStream(BSResourceNiBinaryStream* a_stream)
 75522,0x140d6e780,0x140dc05f0,4,"void Renderer::SaveRenderTargetToFile(RENDER_TARGET a_renderTarget, const char* a_filePath, BSGraphics::TextureFileFormat a_textureFileFormat)"
+75527,0x140d6ec70,0x140dc0ae0,3,void BSGraphics::Renderer::ReleaseTexture(BSGraphics::Texture* a_texture)
+75528,0x140d6ecd0,0x140dc0b40,3,"void BSGraphics::Renderer::GetTextureDimensions(BSGraphics::Texture* a_texture, std::uint32_t* a_width, std::uint32_t* a_height)"
 75532,0x140d6ef90,0x140dc1250,4,"void BSGraphics::Renderer::DispatchCSShader (BSGraphics::Renderer * a_this, BSGraphics::ComputeShader * a_computeShader, uint32_t threadGroupCountX, uint32_t threadGroupCountY, uint32_t threadGroupCountZ)"
 75561,0x140d6ffd0,0x140dc22a0,4,"ID3D11Resource* GetID3D11Resource(BSGraphics::Renderer* a_renderer, uint64_t a_bufferType, uint32_t** a_outIndex, uint32_t a_bufferKind)"
 75564,0x140d70100,0x140dc23d0,4,"void Renderer::SetScissorRect (BSGraphics::Renderer * a_this, int a_left, int a_top, int a_right, int a_bottom)"
@@ -10327,7 +10354,13 @@ id,sse,vr,status,name
 75694,0x140d7bab0,0x140dcf4f0,3,"void SetCameraData(const NiCamera* a_camera, std::uint32_t a_flags)"
 75709,0x140d7cfb0,0x140dd1160,3,void BSGraphics_Renderer_Begin_UpdateJitter_140d7cfb0(BSGraphics::State* a_state)
 75711,0x140d7d130,0x140dd1320,3,"void BSGraphics::State::BuildCameraStateData(CameraStateData* a_entry, NiCamera* a_camera, bool a_useJitter)"
-75721,0x140d7dc50,0x140dd2b60,4,"HRESULT BSGraphics::Renderer::LoadTextureFromStream (ID3D11Device * a_this, BSResourceNiBinaryStream * a_stream, BSGraphics::Texture** a_texture, BSGraphics::DDSInfo* a_ddsinfo, uint32_t param_5, uint32_t param_6)"
+75721,0x140d7dc50,0x140dd2b60,4,"HRESULT BSGraphics::Renderer::LoadTextureFromStream(ID3D11Device* a_device, BSResourceNiBinaryStream* a_stream, BSGraphics::Texture** a_texture, BSGraphics::DDSInfo* a_ddsinfo, std::uint32_t a_param5, std::uint32_t a_param6)"
+75722,0x140d7de60,0x140dd2d70,3,int BSGraphics::Renderer::DXGIMakeSRGB(int a_format)
+75723,0x140d7df10,0x140dd2e20,3,std::uint64_t BSGraphics::Renderer::DXGIBitsPerPixel(int a_format)
+75724,0x140d7dff0,0x140dd2f00,3,"HRESULT BSGraphics::Renderer::CreateD3DResources(ID3D11Device* a_device, int a_resourceDimension, std::uint32_t a_param3, std::uint32_t a_param4, std::uint32_t a_param5, std::uint32_t a_param6, std::uint64_t a_param7, std::uint32_t a_param8, char a_param9, void* a_initData, BSGraphics::Texture** a_texture)"
+75725,0x140d7e330,0x140dd3240,3,"HRESULT BSGraphics::Renderer::CreateTextureFromDDS(ID3D11Device* a_device, BSGraphics::DDS_HEADER* a_header, void* a_bitData, std::uint64_t a_bitSize, BSGraphics::Texture** a_texture, std::uint64_t a_param6, int a_param7)"
+75726,0x140d7e9c0,0x140dd38d0,3,"HRESULT BSGraphics::Renderer::FillInitData(std::uint64_t a_width, std::uint64_t a_height, std::uint64_t a_depth, std::uint64_t a_mipCount, std::uint64_t a_arraySize, std::uint32_t a_format, std::uint64_t a_maxSize, std::uint64_t a_bitSize, std::uint64_t a_bitData, std::uint64_t* a_twidth, std::uint64_t* a_theight, std::uint64_t* a_tdepth, std::int64_t* a_skipMip, void* a_initData)"
+75727,0x140d7eca0,0x140dd3bb0,3,int BSGraphics::Renderer::DXGIFormatFromDDSPixelFormat(BSGraphics::DDS_PIXELFORMAT* a_pixelFormat)
 75961,0x140da35a0,0x140df8510,2,void bhkWorldObject::LoadBinary(NiStream& a_stream)
 75962,0x140da3660,0x140df85d0,2,void bhkWorldObject::LinkObject(NiStream& a_stream)
 75963,0x140da36f0,0x140df8660,2,bool bhkWorldObject::RegisterStreamables(NiStream& a_stream)
@@ -12384,6 +12417,9 @@ id,sse,vr,status,name
 101505,0x141327eb0,0x14135a560,3,bool BSShadowDirectionalLight::GetIsFrustumOrDirectionalLight()
 101506,0x141327ec0,0x14135a570,3,bool BSShadowDirectionalLight::GetIsDirectionalLight()
 101507,0x141327ed0,0x14135a580,3,bool BSShadowDirectionalLight::GetNeedsClipPlanes()
+101532,0x141328370,0x14136aba0,3,void BSShaderResourceManager::CreateSourceTextureRendererData(NiSourceTexture* a_texture)
+101534,0x1413283f0,0x14136ac20,3,void BSShaderResourceManager::ReleaseTexture(BSGraphics::Texture* a_texture)
+101535,0x141328410,0x14136ac40,3,"void BSShaderResourceManager::GetSourceTextureDimensions(NiSourceTexture* a_texture, std::uint32_t* a_width, std::uint32_t* a_height)"
 101562,0x141329cf0,0x14136c520,3,void ImageSpaceEffectFullScreenBlur::~ImageSpaceEffectFullScreenBlur()
 101564,0x141329df0,0x14136c620,3,void ImageSpaceEffectFullScreenBlur::Setup(ImageSpaceEffectFullScreenBlur* a_this)
 101565,0x14132a370,0x14136cba0,3,"void ImageSpaceEffectFullScreenBlur::Render(BSTriShape* a_shape, ImageSpaceEffectParam* a_param)"
@@ -20660,6 +20696,10 @@ id,sse,vr,status,name
 530542,0x140c032c0,0x140c3e140,2,"void* ScrapHeap::AllocateAlignImpl(std::size_t a_size, std::uint32_t a_alignment)"
 530549,0x140c0f680,0x140c4a4b0,2,"void* AbstractHeap::AllocateAlignImpl(std::size_t a_size, std::uint32_t a_alignment)"
 530687,0x140d40600,0x140d89590,3,"void CopyPlanesRebased(NiFrustumPlanes* a_src, NiFrustumPlanes* a_dest, NiPoint3* a_origin)"
+530711,0x140d6d130,0x140dbee90,3,void BSGraphics::Renderer::AddRefDynamicTriShape(BSGraphics::DynamicTriShape* a_shape)
+530712,0x140d6d400,0x140dbf190,3,void BSGraphics::Renderer::AddRefLineShape(BSGraphics::LineShape* a_shape)
+530713,0x140d6d880,0x140dbf670,3,void BSGraphics::Renderer::AddRefDynamicLineShape(BSGraphics::DynamicLineShape* a_shape)
+530715,0x140d6ec60,0x140dc0ad0,3,void BSGraphics::Renderer::AddRefTexture(BSGraphics::Texture* a_texture)
 542544,0x141520ab0,0x141597e00,3,VTABLE_NiTStringMap_Setting__0
 542598,0x141522c28,0x141599f78,3,VTABLE_MagicItem__PreloadableVisitor_0
 542605,0x141523058,0x14159a3a8,3,VTABLE_MagicItemFindFunctor_0
