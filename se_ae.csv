@@ -1695,7 +1695,7 @@ sseid,aeid,confidence,name
 11497,11643,1,
 11499,11645,1,
 11504,11650,1,
-11506,11652,1,
+11506,11652,3,void ExtraDataList::RemoveFollower()
 11508,11654,1,ExtraDataList::GetExtraTextDisplayData_*
 11509,11655,1,
 11510,11656,1,
@@ -1833,6 +1833,7 @@ sseid,aeid,confidence,name
 11952,12091,1,
 11953,12092,1,
 11954,12093,1,
+11956,12095,3,void ExtraDataList::LoadGame(BGSLoadFormBuffer* a_buffer)
 12079,12220,1,ExtraEnableStateParent::dtor_*
 12080,12221,1,ExtraEnchantment::dtor_*
 12081,12222,1,ExtraEncounterZone::dtor_*
@@ -1882,6 +1883,7 @@ sseid,aeid,confidence,name
 12176,12315,1,
 12193,12326,1,
 12194,12327,1,BSTArrayAllocatorFunctor_BSTSmallArrayHeapAllocator_16__::Free_*
+12199,12329,3,BSExtraData* ExtraDataList::GetByType(ExtraDataTypes a_type)
 12203,12331,3,"bool BSPointerHandleManagerInterface::GetSmartPointer(RefHandle* a_handle, NiPointer<TESObjectREFR>* a_refrOut)"
 12204,12332,3,RE::LookupReferenceByHandle
 12215,12340,3,
@@ -1892,6 +1894,7 @@ sseid,aeid,confidence,name
 12225,12350,1,
 12227,12352,1,
 12229,12354,1,BSExtraDataList::RemoveExtraDataByType_140133580
+12233,12358,3,"void TESObjectREFR::Set3DLocked(NiAVObject* a_object, bool a_queue3DTasks)"
 12253,12380,1,
 12254,12381,1,ExtraAnimGraphManager::sub_*
 12258,12385,1,
@@ -1905,6 +1908,7 @@ sseid,aeid,confidence,name
 12270,12397,1,ExtraFollower::sub_*
 12272,12399,3,RE::ExtraLock::REFR_LOCK::GetLockLevel
 12279,12413,1,
+12281,12415,3,ExtraLeveledCreature* ExtraLeveledCreature::ctor()
 12289,12423,1,
 12296,12430,1,
 12298,12432,1,
@@ -2118,6 +2122,7 @@ sseid,aeid,confidence,name
 12930,13078,1,
 12931,13079,1,
 12932,13080,1,
+12935,13090,3,QueuedReferenceManager::CancelQueuedReferenceTask
 12937,13092,1,
 12941,13096,1,
 13125,13267,1,BSTaskThread::Func2_*
@@ -2531,6 +2536,9 @@ sseid,aeid,confidence,name
 14800,14979,1,
 14808,14987,1,
 14809,14988,3,RE::TESForm::GetWeight
+14860,15029,3,bool RefAttachTechniqueInput::AttachArt()
+14861,15030,3,bool RefAttachTechniqueInput::DetachArt()
+14862,15032,3,bool RefAttachTechniqueInput::ForEachAttachTechnique(void* a_functor)
 15029,15203,1,
 15033,15207,2,
 15041,15215,2,
@@ -3282,8 +3290,16 @@ sseid,aeid,confidence,name
 18308,18709,1,
 18309,18710,1,TESObjectLAND::sub_*
 18310,18714,1,
-18320,18729,1,TESObjectLAND::sub_*
-18321,18730,1,TESObjectLAND::sub_*
+18313,18720,3,TESObjectLAND::FindFreeQuadTextureLayer
+18315,18724,3,TESObjectLAND::GetQuadTextureOpacity
+18316,18725,3,TESObjectLAND::SetQuadTextureOpacity
+18317,18726,3,TESObjectLAND::CleanupQuadTextures
+18318,18727,3,TESObjectLAND::RemoveQuadTexture
+18319,18728,3,TESObjectLAND::SwapBaseQuadTexture
+18320,18729,3,TESObjectLAND::PaintQuadTexture
+18321,18730,3,TESObjectLAND::PaintVertexTexture
+18322,18731,3,TESObjectLAND::RemoveQuadTexturesBelowCoverage
+18323,18732,3,TESObjectLAND::GetQuadTextureCoverage
 18326,18739,1,TESObjectLAND::sub_*
 18328,18743,1,TESObjectLAND::sub_*
 18329,18745,1,TESObjectLAND::sub_*
@@ -3299,8 +3315,13 @@ sseid,aeid,confidence,name
 18347,18766,1,TESObjectLAND::sub_*
 18348,18767,1,TESObjectLAND::sub_*
 18349,18768,1,TESObjectLAND::sub_*
+18362,18785,3,TESObjectLAND::GetCellCenter
 18366,18789,1,
+18367,18790,3,TESObjectLAND::MergeQuadBlendWeights
 18368,18791,3,SeasonsofSkyrim::TESObjectLAND::create_land_geometry
+18369,18792,3,TESObjectLAND::RebuildQuadMeshes
+18380,18806,3,BuildQuadTriShape
+18381,18807,3,TESObjectLAND::RemoveQuadTextureLayer
 18402,18696,1,
 18409,18840,1,
 18410,18841,1,
@@ -3605,6 +3626,7 @@ sseid,aeid,confidence,name
 19760,20154,3,
 19762,20157,2,
 19771,20166,2,
+19776,20171,3,void TESObjectREFR::SetExtraHealth(float a_health)
 19789,20194,1,
 19793,20198,1,
 19797,20202,1,
@@ -4186,6 +4208,8 @@ sseid,aeid,confidence,name
 23615,24067,1,
 23616,24068,1,BGSRelationship::Load_*
 23617,24069,1,BGSRelationship::InitItemImpl_*
+23622,24074,3,int32_t GetRelationshipLevelFromRank(int32_t a_rank)
+23623,24075,3,"void TESNPC::SetRelationshipRank(TESNPC* a_other, int32_t a_level)"
 23629,24081,1,BGSRelationship::SaveGame_*
 23630,24082,1,BGSRelationship::LoadGame_*
 23631,24083,1,BGSRelationship::InitLoadGame_*
@@ -5881,6 +5905,7 @@ sseid,aeid,confidence,name
 33294,34069,1,
 33297,34072,1,
 33298,34073,1,
+33307,34082,3,void ActiveEffect::ForEachHitEffect(ForEachHitEffectVisitor* a_visitor)
 33309,34084,1,
 33316,34091,1,
 33318,34093,1,ActiveEffect::ApplySoundEffects_*
@@ -5897,12 +5922,17 @@ sseid,aeid,confidence,name
 33360,34141,1,
 33363,34144,1,ActorMagicCaster::Func9_*
 33365,34146,1,
-33373,34154,1,ActorMagicCaster::sub_*
+33370,34151,3,
+33371,34152,3,void ActorMagicCaster::DetachCastingArt(bool a_clear)
+33373,34154,1,void ActorMagicCaster::CreateWeaponEnchantmentController()
 33377,34158,1,ActorMagicCaster::Func18_140543540
 33379,34160,1,ActorMagicCaster::Func19_140543620
 33380,34161,1,ActorMagicCaster::sub_140543630
 33381,34162,1,ActorMagicCaster::sub_140543680
 33384,34165,1,ActorMagicCaster::Func26_*
+33387,34168,3,void ActorMagicCaster::ReAddCastingLight(ShadowSceneNode* a_sceneNode)
+33391,34172,3,void ActorMagicCaster::CreateCastingLight()
+33392,34174,3,void ActorMagicCaster::RemoveCastingLight()
 33393,34175,1,
 33397,34179,1,
 33398,34180,1,SimpleAnimationGraphManagerHolder::Func7_*
@@ -5917,6 +5947,7 @@ sseid,aeid,confidence,name
 33428,34206,1,
 33430,34208,1,
 33432,34210,1,
+33435,34212,3,void AttachTechniqueInput::SetAttachRoot(NiNode* a_root)
 33442,34220,1,
 33443,34221,1,BSTEventSink_ActorInventoryEvent_::Handle_*
 33444,34222,1,BoundItemEffect::Func8_*
@@ -5999,11 +6030,16 @@ sseid,aeid,confidence,name
 33591,34367,1,
 33592,34368,1,
 33593,34369,1,
+33598,34374,3,"void LightEffect::SwitchAttachedRoot(NiNode* a_root, NiNode* a_attachRoot)"
 33600,34376,1,
 33601,34377,1,
 33602,34378,1,
+33603,34379,3,void LightEffect::CreateLight()
+33604,34380,3,void LightEffect::RemoveLight()
+33605,34381,3,void LightEffect::AttachBestLight(MagicTarget* a_target)
 33607,34383,1,
 33610,34388,1,
+33614,34392,3,NiAVObject* ActiveEffect::GetAttachLightNode(NiAVObject* a_root)
 33617,34395,1,
 33622,34400,1,
 33627,34405,1,
@@ -6045,6 +6081,7 @@ sseid,aeid,confidence,name
 33740,34524,1,
 33741,34525,2,MagicTarget::AddTargetData::CheckAddEffect
 33742,34526,3,papyrus_extender::events::game::magictargetapply_0x1e8
+33743,34527,3,void MagicTarget::UpdateActiveEffects(float a_delta)
 33749,34533,1,MagicTarget::sub_*
 33751,34535,1,MagicTarget::sub_*
 33753,34537,1,MagicTarget::sub_*
@@ -6055,6 +6092,8 @@ sseid,aeid,confidence,name
 33761,34545,1,MagicTarget::CheckAbsorb_*
 33762,34546,1,
 33763,34547,3,RE::MagicTarget::sub_14055470
+33764,34548,3,"void MagicTarget::RemoveActiveEffect(ActiveEffect* a_effect, bool a_remove)"
+33767,34552,3,void MagicTarget::ProcessPostUpdateDispelList()
 33768,34553,1,ActiveEffect::sub_*
 33769,34554,1,
 33770,34556,1,
@@ -6088,6 +6127,9 @@ sseid,aeid,confidence,name
 33863,34659,1,ModelReferenceEffect::Func58_*
 33864,34660,1,ModelReferenceEffect::Func60_*
 33865,34661,1,ModelReferenceEffect::SaveGame_*
+33870,34666,3,bool ModelReferenceEffect::AttachLoadedArt()
+33871,34667,3,void ModelReferenceEffect::DetachLoadedArt()
+33872,34668,3,void ModelReferenceEffect::ReattachArtOnPerspectiveChange()
 33874,34670,1,
 33875,34671,1,SimpleAnimationGraphManagerHolder::Func10_*
 33876,34672,1,
@@ -6111,6 +6153,7 @@ sseid,aeid,confidence,name
 33956,34750,3,enhanced_reanimation::Reanimate::Start
 33957,34746,1,
 33961,34761,1,
+33968,34768,3,Actor* ReferenceEffect::GetTargetActor()
 33970,34770,1,
 34047,34844,1,
 34048,34845,1,
@@ -6275,7 +6318,7 @@ sseid,aeid,confidence,name
 34607,35527,1,
 34610,35530,1,
 34611,35531,1,
-34612,35532,1,
+34612,35532,3,void BGSSaveLoadFileEntry::dtor()
 34614,35534,1,
 34615,35535,1,
 34618,35538,1,
@@ -6292,6 +6335,7 @@ sseid,aeid,confidence,name
 34630,35550,1,
 34645,35567,2,void BGSSaveLoadGame::InitAndFinishLoadForms(bool a_flushIO)
 34647,35569,2,"bool BGSSaveLoadGame::QueueReferenceLoad(TESObjectREFR* a_ref, BGSLoadGameBuffer* a_buffer)"
+34652,35574,3,"void BGSSaveLoadGame::SyncCharacterFromSaveFile(void* a_file, Actor* a_actor)"
 34655,35577,1,
 34657,35579,1,
 34670,35593,1,
@@ -6341,6 +6385,7 @@ sseid,aeid,confidence,name
 34861,35771,1,BGSSaveLoadManager::sub_*
 34862,35772,3,RE::BGSSaveLoadManager::ProcessEvents
 34874,35785,1,RegionalSaveNames::DoNameSave
+34884,35796,3,"void ClearSaveLoadFileEntryList(BSTArray<BGSSaveLoadFileEntry*>& a_list, bool a_freeBuffer)"
 34968,35877,1,
 34984,35890,1,
 34985,35891,1,
@@ -6440,6 +6485,7 @@ sseid,aeid,confidence,name
 35554,36553,3,Main::InitGame
 35555,36554,1,
 35560,36559,3,RE::Main::Draw
+35565,36564,3,void Main::OnIdle()
 35566,36565,2,
 35569,36571,2,
 35570,36573,2,
@@ -6447,6 +6493,7 @@ sseid,aeid,confidence,name
 35572,36575,2,
 35578,36581,2,
 35581,36587,2,
+35582,36588,3,void DrainDeferredFormsAndTaskPool()
 35583,36589,3,
 35585,36591,3,RunTestCameraPathCapture
 35593,36601,3,RE::Main::ReloadFormData
@@ -6477,6 +6524,8 @@ sseid,aeid,confidence,name
 35991,36966,1,
 36010,36985,1,
 36174,37147,2,
+36197,37176,3,void Actor::Predestroy()
+36199,37178,3,"void Actor::Set3D(NiAVObject* a_object, bool a_queue3DTasks)"
 36215,37195,1,
 36218,37198,1,
 36219,37199,1,
@@ -6532,6 +6581,7 @@ sseid,aeid,confidence,name
 36605,37613,1,
 36621,37629,1,
 36631,37639,3,RE::Actor::Decapitate
+36637,37645,3,bool Actor::HideLimbNode(uint32_t a_limb)
 36658,37666,1,
 36668,37676,1,
 36678,37686,3,RE::Actor::AddToFaction
@@ -6557,6 +6607,10 @@ sseid,aeid,confidence,name
 36763,37779,1,
 36775,37791,3,RE::Actor::InitItemImpl
 36776,37792,2,
+36777,37793,3,void Actor::CreateMovementController()
+36778,37794,3,void Actor::ReleaseMovementController()
+36779,37795,3,void Actor::InitAnimationDrivenMovement()
+36780,37796,3,void Actor::InitMotionDrivenMovement()
 36784,37800,1,
 36785,37801,1,
 36786,37802,1,
@@ -6646,6 +6700,7 @@ sseid,aeid,confidence,name
 37019,38047,1,
 37026,38054,1,
 37030,38058,1,
+37037,38065,3,void Actor::UpdateMovementController(bool a_animationDriven)
 37038,38066,1,TESBoundObject::SendActorItemEquippedEvent_*
 37039,38067,1,
 37040,38068,1,
@@ -6716,12 +6771,14 @@ sseid,aeid,confidence,name
 37353,38302,1,
 37390,38338,3,RE::ActorKill::GetEventSource
 37392,38340,3,RE::DisarmedEvent::GetEventSource
+37454,43941,3,void NiPoint3::Unitize()
 37500,38447,1,BSResponse_gs_T1_T2_T3_T4_ge_::sub_140620070
 37507,38449,1,
 37508,38450,1,Character::sub_*
-37509,38451,1,Actor::sub_*
-37510,38452,3,RE::Actor::sub_140620690
-37511,38453,1,Actor::sub_*
+37509,38451,1,void Actor::UpdateHealthRegen(float a_delta)
+37510,38452,3,void Actor::UpdateStaminaRegen(float a_delta)
+37511,38453,1,void Actor::UpdateMagickaRegen(float a_delta)
+37512,38454,3,void Actor::UpdateVoiceRecoveryTime(float a_delta)
 37513,38455,3,RE::Actor::RestoreActorValue_140620900
 37517,38462,1,
 37520,38465,1,ActorValueOwner::SetBaseActorValue_*
@@ -6798,6 +6855,7 @@ sseid,aeid,confidence,name
 37671,38625,1,
 37674,38628,3,papyrus_extender::events::game::weaponhit::static::target_0x6C7
 37677,38631,1,
+37678,38632,3,void Actor::UpdateBleedout(float a_delta)
 37726,38671,3,RE::CriticalHit::GetEventSource
 37752,38697,3,RE::Actor::StopInteractingQuick
 37757,38702,3,RE::Actor::GetMount
@@ -6824,6 +6882,7 @@ sseid,aeid,confidence,name
 37806,38755,1,Character::sub_*
 37808,38757,3,RE::Actor::InterruptCast
 37810,38759,3,RE::Actor::IsCasting
+37812,38761,3,bool Actor::CanRegenerateMagicka()
 37814,38763,1,Character::sub_*
 37815,38764,1,Actor::IsDualCasting_*
 37816,38765,1,PlayerCharacter::sub_*
@@ -6839,6 +6898,7 @@ sseid,aeid,confidence,name
 37828,38782,3,RE::Actor::HasSpell
 37829,38783,1,
 37830,38784,3,
+37831,38785,3,void Character::UpdateElapsedTime(float a_delta)
 37832,38786,3,RE::MagicTarget::Func1_140633090
 37833,38787,1,Character::sub_*
 37838,38792,1,Actor::SetMaximumWardPower_*
@@ -6853,7 +6913,7 @@ sseid,aeid,confidence,name
 37856,38810,1,Actor::GetCurrentShoutLevel_*
 37857,38811,1,
 37858,38812,1,Character::sub_*
-37859,38813,1,
+37859,38813,3,void Actor::StopCurrentVoice()
 37860,38815,1,Character::sub_*
 37861,38816,3,RE::Actor::GetSoulLevelValue
 37862,38817,3,RE::Actor::GetSoulSize
@@ -6918,12 +6978,14 @@ sseid,aeid,confidence,name
 38114,39070,1,Job_Update_low_list_helper_3_*
 38115,39071,1,Job_Low_messages_*
 38118,39074,1,Job_VM_update_*
+38119,39075,3,void SwapAndRunSkyrimVMTaskJobs()
 38122,39078,1,Job_Ref_movement_*
 38123,39079,1,Job_Path_update_*
 38124,39080,1,Job_Bounds_manager_*
 38126,39082,1,Job_Script_clear_*
 38127,39083,1,Job_Sleep_manager_*
 38128,39084,1,Job_IO_*
+38136,39092,3,void Job_Post_process()
 38144,39101,1,Job_ClonePools_Update_*
 38146,39104,1,
 38148,39106,1,TESObjectREFR::sub_*
@@ -7115,6 +7177,9 @@ sseid,aeid,confidence,name
 38510,39520,1,
 38511,39521,1,
 38512,39522,1,
+38514,39524,3,void AIProcess::StopVoice(bool a_clear)
+38515,39525,3,VOICE_STATE AIProcess::GetVoiceState()
+38516,39526,3,void AIProcess::SetVoiceState(VOICE_STATE a_state)
 38520,39530,1,
 38521,39531,1,
 38529,39539,2,
@@ -7279,6 +7344,7 @@ sseid,aeid,confidence,name
 38946,39998,1,
 38947,39999,1,
 38949,40002,1,
+38950,40003,3,float AIProcess::GetBleedoutParam2B0()
 38951,40004,1,
 38953,40006,1,
 38954,40007,1,
@@ -7411,9 +7477,15 @@ sseid,aeid,confidence,name
 39343,40414,1,
 39344,40415,1,
 39346,40417,1,
+39351,40423,3,bool Actor::IsOverlapping3D(NiAVObject* a_object)
+39352,40424,3,void HideTrackedRefs3D()
+39353,40425,3,void Actor::HideRefIfOverlapping(TESObjectREFR* a_ref)
+39355,40427,3,void Actor::RestoreHiddenRefsIfClear()
 39362,40434,1,
 39365,40437,3,RE::PlayerCharacter::CenterOnCell_Impl
 39371,40443,1,
+39377,40449,3,void PlayerCharacter::UpdateCameraAndAudioListener()
+39378,40450,3,"void PlayerCharacter::UpdateInFreeCamera(float a_delta, bool a_freezeTime)"
 39384,40456,1,
 39391,40466,1,
 39397,40472,1,
@@ -7442,6 +7514,7 @@ sseid,aeid,confidence,name
 39578,40664,1,
 39612,40698,3,"TintMask* PlayerCharacter::GetTintMask(std::int32_t a_type, std::int32_t a_index)"
 39614,40700,1,
+39618,40704,3,void PlayerCharacter::UpdateActiveEffectsWhilePaused()
 39623,40709,3,PlayerCharacter::ClearCurrentPrisonFaction
 39637,40724,2,
 39666,40753,1,
@@ -7450,6 +7523,7 @@ sseid,aeid,confidence,name
 40056,41067,3,RE::LocationDiscovery::GetEventSource
 40060,41071,3,RE::ShoutAttack::GetEventSource
 40230,41233,1,
+40235,41238,3,void PlayerCharacter::UpdateCombatState(float a_delta)
 40281,41290,1,
 40282,41291,1,
 40287,41296,3,ProcessLists::Update
@@ -7466,12 +7540,16 @@ sseid,aeid,confidence,name
 40327,41337,1,
 40330,41340,3,RE::ProcessLists::StopCombatAndAlarmOnActor
 40354,41367,3,ProcessLists::UpdateHighActors
+40356,41369,3,"void InitializeQueuedHighActor(ActorHandle& a_actor, float a_delta, bool a_skipUpdate)"
+40358,41371,3,void ProcessLists::UpdatePlayerAnimation()
+40359,41372,3,void ProcessLists::UpdateHighActorsElapsedTime()
 40376,41390,2,
 40377,41391,2,
 40388,41402,1,
 40394,41408,1,
 40396,41410,3,RE::ProcessLists::ClearCachedFactionFightReactions
 40398,41412,1,
+40434,41450,3,void InsertNearbyActorSortedByDistance(Actor* a_actor)
 40459,41476,3,BeginLowActorUpdate
 40478,41497,3,LockFreeRing2048Push
 40499,41507,3,LockFreeRing2048Pop
@@ -7500,6 +7578,9 @@ sseid,aeid,confidence,name
 40605,41634,2,
 40606,41635,1,
 40612,41642,1,
+40680,41691,3,MovementControllerNPC* MovementControllerNPC::ctor(std::uint32_t a_formID)
+40690,41701,3,void MovementControllerNPC::PrepareAnimationDrivenAgents()
+40691,41702,3,void MovementControllerNPC::PrepareMotionDrivenAgents()
 40708,41719,1,
 40723,41734,1,
 40741,41752,1,
@@ -8004,15 +8085,17 @@ sseid,aeid,confidence,name
 42837,44006,1,
 42842,44014,1,HitData::sub_*
 42845,44017,1,
-42854,44029,1,ArrowProjectile::sub_*
-42857,44032,1,ArrowProjectile::sub_*
+42854,44029,3,void ArrowProjectile::BounceOffImpact()
+42855,44030,3,void ArrowProjectile::AttachImpaledProjectile()
+42857,44032,3,void ArrowProjectile::UpdateCollisionFilter(NiAVObject* a_object)
 42860,44035,1,MissileProjectile::SaveGame_*
 42861,44036,1,MissileProjectile::LoadGame_*
 42862,44037,1,MissileProjectile::InitLoadGame_*
 42863,44038,1,
-42865,44040,1,ArrowProjectile::sub_*
+42865,44040,3,void ArrowProjectile::RestoreImpale()
 42866,44041,1,MissileProjectile::Func189_*
 42867,44042,1,MissileProjectile::Handle3DLoaded_*
+42882,44059,3,"void MuzzleFlash::Update(float a_delta, Actor* a_actor)"
 42884,44061,1,
 42885,44062,1,
 42886,44063,1,
@@ -8025,10 +8108,13 @@ sseid,aeid,confidence,name
 42911,44091,2,
 42913,44093,2,
 42914,44094,2,
+42920,44100,3,Projectile* Projectile::ctor(LaunchData* a_data)
+42921,44101,3,void Projectile::~Projectile()
 42928,44108,1,
 42930,44110,1,
 42939,44119,1,
 42954,44135,1,
+42966,44149,3,void Projectile::RemoveLight()
 42983,44166,3,
 42993,44176,1,
 42997,44183,1,Projectile::GetLinearVelocity_*
@@ -8040,6 +8126,7 @@ sseid,aeid,confidence,name
 43008,44199,1,Projectile::sub_*
 43010,44201,1,TESObjectREFR::sub_*
 43014,44205,1,Projectile::sub_*
+43020,44211,3,"void Projectile::Update3DTransform(bool a_updateRotation, bool a_applyExtraRotation, NiAVObject* a_object)"
 43021,44212,1,FlameProjectile::sub_*
 43022,44213,3,papyrus_extender::events::game::weaponhit::projectile::target_0x38d
 43026,44217,1,TESObjectREFR::sub_*
@@ -12145,6 +12232,7 @@ sseid,aeid,confidence,name
 69309,70682,1,
 69310,70683,1,
 69311,70684,1,
+69315,70689,3,"float NiFastATan2(float a_y, float a_x)"
 69321,70703,3,
 69322,70704,3,
 69331,70713,1,
@@ -13343,6 +13431,7 @@ sseid,aeid,confidence,name
 73875,75612,3,
 73876,75613,3,
 73897,75634,3,IOManager::NotifyTaskComplete
+73900,75637,3,IOManager::CancelTaskDirect
 73901,75638,3,IOManager::CancelTask
 73902,75639,3,IOManager::WaitForTask
 73914,75651,3,BSTaskManagerThread::Run
@@ -13701,6 +13790,7 @@ sseid,aeid,confidence,name
 76018,77851,1,
 76030,77863,1,
 76033,77866,1,
+76042,77875,3,"bool NiAVObject::SetCollisionEnabled(bool a_enable, bool a_recursive, bool a_ignoreBSXFlags)"
 76071,77905,2,
 76072,77906,2,
 76073,77907,1,
@@ -14788,6 +14878,7 @@ sseid,aeid,confidence,name
 89391,91859,3,RE::ObstacleBuildQueue::ctor
 89392,91860,3,RE::ObstacleBuildQueue::dtor
 89395,91863,3,RE::ObstacleBuildQueue::Process
+89403,91873,3,MovementControllerAI* MovementControllerAI::ctor(std::uint32_t a_formID)
 89413,91884,2,
 89414,91885,1,
 89421,91892,1,IMovementInterface::sub_*
@@ -15947,6 +16038,7 @@ sseid,aeid,confidence,name
 99691,106325,1,
 99692,106326,1,
 99693,106327,1,
+99694,106328,3,BSLight* ShadowSceneNode::AddOrUpdateActiveLight(BSLight* a_light)
 99696,106330,1,
 99697,106331,1,
 99698,106332,1,
@@ -15958,6 +16050,8 @@ sseid,aeid,confidence,name
 99708,106342,1,
 99714,106351,3,
 99718,106355,1,
+99721,106358,3,BSLight* ShadowSceneNode::FindActiveLight(NiLight* a_light)
+99722,106359,3,BSLight* ShadowSceneNode::GetQueuedLight(NiLight* a_light)
 99724,106361,1,
 99728,106365,1,
 99730,106367,1,
