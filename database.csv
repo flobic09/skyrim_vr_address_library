@@ -1551,6 +1551,7 @@ id,sse,vr,status,name
 22339,0x140310e60,0x140322370,3,po3tweaks::NoCheatMode::GodMode
 22340,0x140310ec0,0x1403223d0,3,po3tweaks::NoCheatMode::ImmortalMode
 22350,0x140311250,0x140322760,3,powerof3tweaks::ToggleCollisionFix::ToggleCollision
+22389,0x140313360,0x1403247E0,1,SpeakVoiceLine call site 3
 22465,0x140316e60,0x140328370,3,Cmd_SaveGame_Execute
 22754,0x1403232e0,0x140332a90,3,void TESQuest::CompleteAllStages()
 22764,0x140323ca0,0x140333450,3,DumpSaveGameState
@@ -2040,6 +2041,7 @@ id,sse,vr,status,name
 26344,0x1403d6d50,0x1403e66c0,3,"void ApplyStatMorphToGeometry(BSFaceGenDB::TRI::DBTraits::StatMorphData* a_morph, NiAVObject* a_object, float a_weight)"
 26345,0x1403d6f50,0x1403e68c0,4,"void ApplyStatMorphToBaseData(BSFaceGenDB::TRI::DBTraits::StatMorphData* a_morph, NiAVObject* a_object, float a_weight)"
 26346,0x1403d72a0,0x1403e6c10,2,BSFaceGenMorphDataHead* BSFaceGenMorphDataHead::Ctor(void* a_triData)
+26348,0x1403D7740,0x1403E70B0,1,"void BSFaceGenMorphDataHead::ApplyMorph(int a_type, int a_index, NiAVObject* a_shape, float a_value)"
 26356,0x1403d7bb0,0x1403e7520,2,BSFaceGenMorphDataHair* BSFaceGenMorphDataHair::ctor(void* a_triData)
 26360,0x1403d7dc0,0x1403e7730,2,"BSFaceGenBaseMorphExtraData* BSFaceGenBaseMorphExtraData::ctor(NiAVObject* a_geometry, void* a_triData)"
 26400,0x1403d8480,0x1403e7df0,2,NiObject* BSFaceGenNiNode::CreateClone(NiCloningProcess& a_cloning)
@@ -2055,6 +2057,7 @@ id,sse,vr,status,name
 26429,0x1403d9cc0,0x1403e9640,4,char* BSFaceGenKeyframeMultiple::GetModifierName(std::uint32_t a_modifier)
 26430,0x1403d9ce0,0x1403e9660,4,char* BSFaceGenKeyframeMultiple::GetPhonemeName(std::uint32_t a_phoneme)
 26431,0x1403d9d00,0x1403e9680,4,char* BSFaceGenKeyframeMultiple::GetCustomName(std::uint32_t a_custom)
+26441,0x1403DA210,0x1403E9B90,1,BSFaceGenMorphDataHead* BSFaceGenNiNode::GetMorphData(NiAVObject* a_shape)
 26454,0x1403db420,0x1403eada0,2,ApplyMasksToRenderTargets
 26455,0x1403db780,0x1403eb110,3,void BSFaceGenManager::UpdatePendingCustomizationTextures()
 26458,0x1403dbda0,0x1403eb710,3,void BSFaceGenNiNode::UpdateModelFace()
@@ -3768,6 +3771,7 @@ id,sse,vr,status,name
 34414,0x14056cb80,0x140573180,3,void DialogueItem::dtor()
 34429,0x14056D570,0x140573B70,4,"void DialogueSubtitleStrings (char **a1, TESTopic *a2, TESTopicInfo *a3, Character *a4, void *a5)"
 34434,0x14056DA60,0x140574060,4,"void DialogueMenuStrings (void *a1, TESQuest *a2, TESTopic *a3, TESTopicInfo *a4, TESObjectREFR *a5, void *a6)"
+34436,0x14056DD60,0x140574360,1,MenuTopicManager dialogue response call site
 34442,0x14056e540,0x140574b40,3,bool MenuTopicManager::SelectFirstResponse(bool a_skipHidden)
 34443,0x14056e5c0,0x140574bc0,3,bool MenuTopicManager::SelectNextResponse()
 34444,0x14056e5f0,0x140574bf0,3,bool MenuTopicManager::SelectResponseAt(std::int32_t a_index)
@@ -4069,6 +4073,7 @@ id,sse,vr,status,name
 36527,0x1405e72f0,0x1405efa10,4,Actor::GetGoldAmount
 36532,0x1405e7500,0x1405efc20,3,bool Actor::CanAttackActor(Actor* a_actor)
 36537,0x1405e7e40,0x1405f0560,3,RE::Actor::GetHostileToActor
+36540,0x1405E8070,0x1405F0790,1,Actor::UpdateInDialogue speak call site
 36541,0x1405e8700,0x1405f0e20,3,po3tweaks::VoiceModulation::SetObjectToFollow
 36543,0x1405e9270,0x1405f1980,4,"void Actor::UpdateSoundCallBack_1405E9270 (Actor * param_1, undefined8 param_2, undefined1 param_3)"
 36546,0x1405e9df0,0x1405f2500,3,"void Character::TriggerMiscDialogue(int a_dialogueSubtype, bool a_interruptDialogue)"
@@ -4546,6 +4551,7 @@ id,sse,vr,status,name
 38677,0x1406759E0,0x14067EEB0,4,"bhkBoxShape * bhkBoxShape::bhkBoxShape(bhkBoxShape * a_this, RE::NiPoint3* a_halfExtents)"
 38724,0x1406776a0,0x140680b20,2,void BSPathingSolutionArray::Destruct(char a_free)
 38726,0x1406777c0,0x140680c40,4,"void HighProcessData::ClearHeadtrackTarget(HEAD_TRACK_TYPE a_headtrackType, bool a_defaultHold)"
+38747,0x140678B00,0x140681F80,1,Actor::Speak response (call site of SpeakVoiceLine)
 38752,0x140679000,0x140682480,3,BSTArray_EraseRange_RefCountedPairs
 38760,0x1406797d0,0x140682c50,3,"void HighProcessData::SetHeadtrackTarget(HEAD_TRACK_TYPE a_headtrackType, TESObjectREFR* a_target)"
 38769,0x140679b70,0x140682ff0,2,MagicItem* AIProcess::GetCurrentPackageSpell()
@@ -5071,6 +5077,7 @@ id,sse,vr,status,name
 43416,0x1407678c0,0x140792c10,2,void CombatCoverSearchDebugData::SaveGame(BGSSaveGameBuffer* a_buf)
 43417,0x1407679e0,0x140792d30,2,void CombatCoverSearchDebugData::LoadGame(BGSLoadGameBuffer* a_buf)
 43466,0x140768c10,0x140793f60,4,"bool SayCombatDialogueResolveHandles(void* a_arg1, CombatController* a_combatController, std::int32_t a_type, std::int32_t a_subtype, bool a_flag)"
+43467,0x140768DA0,0x1407940F0,1,Console SpeakSound call site
 43482,0x14076A450,0x1407957A0,3,bool CombatGroup::AddTarget(TESObjectREFR* a_target)
 43483,0x14076A560,0x1407958B0,3,void CombatGroup::RemoveTargetByRef(TESObjectREFR* a_ref)
 43484,0x14076A5E0,0x140795930,3,bool CombatGroup::IsTarget(TESObjectREFR* a_ref)
@@ -8748,6 +8755,7 @@ id,sse,vr,status,name
 69566,0x140c723c0,0x140cb8770,3,void* BSDynamicTriShape::LockDynamicData()
 69568,0x140c72420,0x140cb87d0,3,void BSDynamicTriShape::UnlockDynamicData()
 69569,0x140c72480,0x140cb8830,3,void BSDynamicTriShape::ResizeDynamicData(std::uint32_t a_dataSize)
+69570,0x140C724D0,0x140CB8880,1,"void BSDynamicTriShape::UpdateDynamicData(float* a_xyz, bool a_flag)"
 69573,0x140c72c60,0x140cb9010,3,BSDynamicTriShape* BSDynamicTriShape::scalar_deleting_destructor(std::uint32_t a_flags)
 69575,0x140c72da0,0x140cb9150,2,NiObject* NiPointLight::CreateClone(NiCloningProcess& a_cloning)
 69577,0x140c72f00,0x140cb92b0,2,void NiPointLight::LoadBinary(NiStream& a_stream)
@@ -8808,7 +8816,6 @@ id,sse,vr,status,name
 69819,0x140c7f250,0x140cc5af0,2,void NiGeometry::SaveBinary(NiStream& a_stream)
 69820,0x140c7f360,0x140cc5c00,2,bool NiGeometry::IsEqual(NiObject* a_object)
 69832,0x140c7ff10,0x140cc67b0,2,void NiGeometry::PostLinkObject(NiStream& a_stream)
-70045,0x140c871e0,0x140ccdac0,3,void NiParticlesData::LoadBinary_140C871E0(longlong param_1,longlong param_2)
 69838,0x140c80b80,0x140cc7420,3,void NiTriBasedGeom::NiTriBasedGeom(NiGeometryData* a_data)
 69862,0x140c822b0,0x140cc8c30,2,bool NiSkinData::RegisterStreamables(NiStream& a_stream)
 69863,0x140c822d0,0x140cc8c50,2,void NiSkinData::SaveBinary(NiStream& a_stream)
@@ -8867,6 +8874,7 @@ id,sse,vr,status,name
 70014,0x140c86110,0x140ccc9f0,2,void NiIntegersExtraData::LoadBinary(NiStream& a_stream)
 70017,0x140c861f0,0x140cccad0,2,void NiIntegersExtraData::SaveBinary(NiStream& a_stream)
 70018,0x140c86290,0x140cccb70,2,bool NiIntegersExtraData::IsEqual(NiObject* a_object)
+70045,0x140c871e0,0x140ccdac0,3,void NiParticlesData::LoadBinary_140C871E0(longlong param_1,longlong param_2)
 70048,0x140c87a50,0x140cce350,2,void NiParticlesData::SaveBinary(NiStream& a_stream)
 70073,0x140c88b00,0x140ccf490,2,void NiParticleMeshesData::LoadBinary(NiStream& a_stream)
 70074,0x140c88b30,0x140ccf4c0,2,void NiParticleMeshesData::LinkObject(NiStream& a_stream)
@@ -10603,8 +10611,6 @@ id,sse,vr,status,name
 76679,0x140dd6900,0x140e2b890,3,"hkBool hkpRayCollidableFilter::IsCollisionEnabled(const hkpWorldRayCastInput& a_input, const hkpCollidable& a_collidable)"
 76680,0x140dd6930,0x140e2b8c0,3,"hkBool hkpShapeCollectionFilter::IsCollisionEnabled2(const hkpCollisionInput& a_input, const hkpCdBody& a_bodyA, const hkpCdBody& a_bodyB, const hkpShapeContainer& a_shapeA, const hkpShapeContainer& a_shapeB, hkpShapeKey a_keyA, hkpShapeKey a_keyB)"
 76681,0x140dd6a80,0x140e2ba10,3,"bool bhkCollisionFilter::CheckCollisionFilterInfo(std::uint32_t a_filterInfoA, std::uint32_t a_filterInfoB)"
-76676,0x140dd6780,0x140e2b710,4,"undefined1 *hkpCollidableCollidableFilter::isCollisionEnabled_140DD6780(longlong param_1,undefined1 *param_2,longlong param_3,longlong param_4)"
-76677,0x140dd67b0,0x140e2b740,4,"undefined1 *hkpShapeCollectionFilter::numShapeKeyHitsLimitBreached_140DD67B0 (longlong param_1,undefined1 *param_2,undefined8 param_3,longlong param_4,longlong *param_5,longlong *param_6,int param_7)"
 76683,0x140dd6d10,0x140e2bce0,4,"void bhkCollisionFilter::SetLayerPairCollisionEnabled(COL_LAYER a_layerA, COL_LAYER a_layerB, bool a_enabled)"
 76684,0x140dd6d90,0x140e2bd60,4,"void bhkCollisionFilter::SetLayerBitfield(COL_LAYER a_layer, std::uint64_t a_mask)"
 76693,0x140dd94e0,0x140e2e4b0,4,"void hkpAllRayHitTempCollector::AddRayHit(const hkpCdBody& a_body, const hkpShapeRayCastCollectorOutput& a_hitInfo)"
