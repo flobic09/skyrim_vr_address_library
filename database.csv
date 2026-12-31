@@ -532,7 +532,7 @@ id,sse,vr,status,name
 15033,0x1401ad900,0x1401bd690,2,void BGSDecalManager::Update()
 15041,0x1401ae1c0,0x1401be040,2,void BGSDecalManager::ClearDecalRenderData()
 15045,0x1401ae520,0x1401be3e0,2,void BGSDecalManager::UpdateSimpleDecals()
-15060,0x1401afb10,0x1401bfb20,4,"ulonglong NiAVObject::sub_1401AFB10(longlong *param_1,undefined8 param_2)"
+15060,0x1401afb10,0x1401bfb20,3,uint32_t NiAVObject::FindEligibleAttachNode(BGSDecalManager::AdditionData* a_data)
 15073,0x1401b02a0,0x1401c02b0,4,void hkpAllRayHitTempCollector::Reset()
 15118,0x1401b13f0,0x1401c1400,3,RE::BGSDecalManager::RemoveItem
 15122,0x1401b16d0,0x1401c16e0,2,"void BGSDecalNode::OnVisible(NiCullingProcess& a_process, std::int32_t a_alphaGroupIndex)"
@@ -1575,6 +1575,7 @@ id,sse,vr,status,name
 22339,0x140310e60,0x140322370,3,ConsoleFunc::handler::ToggleGodMode
 22340,0x140310ec0,0x1403223d0,3,ConsoleFunc::handler::ToggleImmortalMode
 22350,0x140311250,0x140322760,3,powerof3tweaks::ToggleCollisionFix::ToggleCollision
+22391,0x140313600,0x140324a80,3,bool ConsoleFunc::handler::ToggleGrass()
 22389,0x140313360,0x1403247E0,1,SpeakVoiceLine call site 3
 22465,0x140316e60,0x140328370,3,Cmd_SaveGame_Execute
 22754,0x1403232e0,0x140332a90,3,void TESQuest::CompleteAllStages()
@@ -4740,7 +4741,7 @@ id,sse,vr,status,name
 39365,0x14069c2a0,0x1406bc6c0,3,"bool PlayerCharacter::CenterOnCell_Impl(const char* a_cellName, RE::TESObjectCELL* a_cell)"
 39366,0x14069c540,0x1406bc970,3,char PlayerCharacter::UpdateCellTransition()
 39371,0x14069d2c0,0x1406bd770,3,Actor::CanSleepWait
-39372,0x14069d6e0,0x1406bde50,2,RE::Actor::CanFastTravel
+39372,0x14069d6e0,0x1406bdb90,3,RE::Actor::CanFastTravel
 39373,0x14069d9a0,0x1406be070,3,void PlayerCharacter::ExecuteCellTransition()
 39375,0x14069e580,0x1406BEC10,3,"PlayerCharacter::Update(PlayerCharacter *a1, float* a2, float a3)"
 39377,0x14069f3e0,0x1406bfb20,3,void PlayerCharacter::UpdateCameraAndAudioListener()
@@ -8669,7 +8670,16 @@ id,sse,vr,status,name
 69142,0x140c60390,0x140ca5940,2,bool NiObjectNET::RegisterStreamables(NiStream& a_stream)
 69143,0x140c60450,0x140ca5a00,2,void NiObjectNET::SaveBinary(NiStream& a_stream)
 69144,0x140c60570,0x140ca5b20,2,bool NiObjectNET::IsEqual(NiObject* a_object)
+69147,0x140c60900,0x140ca5eb0,4,"bool NiObjectNET::AddExtraData(const BSFixedString& a_key, NiExtraData* a_extra)"
+69148,0x140c60990,0x140ca5f40,4,bool NiObjectNET::AddExtraData(NiExtraData* a_extra)
+69149,0x140c60ad0,0x140ca6080,4,NiExtraData* NiObjectNET::GetExtraData(const BSFixedString& a_key)
+69150,0x140c60bb0,0x140ca6160,4,bool NiObjectNET::RemoveExtraData(const BSFixedString& a_key)
+69151,0x140c60ca0,0x140ca6250,4,bool NiObjectNET::RemoveExtraDataAt(std::uint16_t a_extraDataIndex)
+69152,0x140c60d10,0x140ca62c0,4,void NiObjectNET::RemoveAllExtraData()
+69153,0x140c60e30,0x140ca63e0,4,bool NiObjectNET::SetExtraDataSize(std::uint16_t a_size)
 69156,0x140c60fb0,0x140ca6560,4,void NiObjectNET::RemoveController(NiTimeController* a_controller)
+69158,0x140c61110,0x140ca66c0,4,bool NiObjectNET::InsertExtraData(NiExtraData* a_extra)
+69159,0x140c612b0,0x140ca6860,4,void NiObjectNET::DeleteExtraData(std::uint16_t a_extraDataIndex)
 69161,0x140c613e0,0x140ca6990,2,void NiObjectNET::PostLinkObject(NiStream& a_stream)
 69177,0x140c61a30,0x140ca6fe0,2,void NiRefObject::DeleteThis()
 69178,0x140c61a50,0x140ca7000,3,void NiAVObject::UpdateWorldData(NiUpdateData* a_data)
@@ -11066,7 +11076,7 @@ id,sse,vr,status,name
 80291,0x140ecdd70,0x140f2aa60,3,"void* IMenu::deleting_dtor(IMenu* a_this, std::uint8_t a_flags)"
 80294,0x140ecdee0,0x140f2abd0,4,void BSScaleformExternalTexture::ReleaseTexture()
 80295,0x140ecdf50,0x140f2ac40,4,bool BSScaleformExternalTexture::SetTexture(NiTexture* a_texture)
-80298,0x140ece010,0x140f2ab20,3,bool BSScaleformExternalTexture::LoadPNG(const BSFixedString& a_path)
+80298,0x140ece010,0x140f2ad00,4,bool BSScaleformExternalTexture::LoadPNG(const BSFixedString& a_path)
 80300,0x140ece0d0,0x140f2adc0,3,ScaleformTranslationpp::BSScaleformMovieLoaderEx::Ctor
 80302,0x140ece790,0x140f2b480,3,"bool BSScaleformManager::LoadMovie(IMenu* a_menu, GPtr<GFxMovieView>& a_viewOut, const char* a_fileName, ScaleModeType a_mode, float a_backGroundAlpha)"
 80307,0x140ecee30,0x140f2bb20,4,bool BSScaleformManager::IsValidName(const char* a_name)
